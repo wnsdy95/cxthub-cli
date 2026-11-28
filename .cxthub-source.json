@@ -119,7 +119,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "dd59feef0c26cb8e2f86c7a3f668a82ac36f4060a0b3907bbdd45a70224ede0e"
+      "sha256": "b148dee6f6e3849a6ee0362e58f61e3c9d16d31b6f29a55263113d37ffb63982"
     },
     "go.mod": {
       "mode": "100644",
@@ -607,11 +607,11 @@
     },
     "internal/adapters/delivery/cli/setup.go": {
       "mode": "100644",
-      "sha256": "abc109ff2260de3af6be656b061fa3b3512cda90eb6ec41784c1c3ecb879b060"
+      "sha256": "ef6ccbddd4a99aba2685266aab02baa7bba4a90770c9e1b158aa8a29409a9f81"
     },
     "internal/adapters/delivery/cli/setup_github_test.go": {
       "mode": "100644",
-      "sha256": "b1469fff1b92512b5b81c7fadf0b7a7b28b628a4d839820c9c5cd29671bce3a5"
+      "sha256": "59b4298bf5422cb0fc909c45c325a1e7e04488b784182b325f704005282a369a"
     },
     "internal/adapters/delivery/cli/setup_hooks_test.go": {
       "mode": "100644",
@@ -1494,8 +1494,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "8b18789f65d6e0b76ff8d2911c3f46944533426c",
+  "source_commit": "de87f2f70c4471d923f2cc5b9ce18088a64921ab",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "a6af330d725fc145fb97822f45cf817d9aada548",
+  "source_tree": "79288bc809420e11ad526dfcf3b9a6b970fa702f",
   "version": 1
 }
