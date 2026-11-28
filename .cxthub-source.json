@@ -119,7 +119,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "b148dee6f6e3849a6ee0362e58f61e3c9d16d31b6f29a55263113d37ffb63982"
+      "sha256": "c865c55c6f311484e8eb5e4f9f871918e5c084b8142036f79e2775415236d16b"
     },
     "go.mod": {
       "mode": "100644",
@@ -1311,7 +1311,7 @@
     },
     "internal/domain/segment_diagnosis.go": {
       "mode": "100644",
-      "sha256": "7b3871be4b2642d1fc85e222c8935422c5c63a561a89cdd006e7723463cc7af5"
+      "sha256": "5c54a440db3a16e7bc496bb7bf8b99de49db37e2bfc5e5af715a79215173f551"
     },
     "internal/domain/segment_diagnosis_test.go": {
       "mode": "100644",
@@ -1494,8 +1494,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "a13d836fea40521bb7bfa09faa077e7dde40429c",
+  "source_commit": "158e2121688a7245da559b1ca9c6cc4ccc7d45dc",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "786d840a21c304fbf96a0c89f9d3962523c84e1a",
+  "source_tree": "93827346ba9cf0ed09e552e6e88588ed64378c2f",
   "version": 1
 }
