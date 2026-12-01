@@ -163,7 +163,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "19d5fb25c86402887e132f7b45a60e0d9de79aa418789b51596d0ec014dbe442"
+      "sha256": "19a4c242f1be34bda5792bf372d06d8e83350aedfc60aedc8199b41503490a2f"
     },
     "go.mod": {
       "mode": "100644",
@@ -815,11 +815,11 @@
     },
     "internal/adapters/gitctx/session_git_records.go": {
       "mode": "100644",
-      "sha256": "ca418a72a444a623aadb968d9a74945f6f6072239a9c81d55453eddae4d7148b"
+      "sha256": "6b33c73b012b57eb600a3652a64995805e297c81fb33379be8d81eca7b42852d"
     },
     "internal/adapters/gitctx/session_git_records_test.go": {
       "mode": "100644",
-      "sha256": "22d54b3b9b77e9e8369be63c4d583df4b668fed803ee8818ab7610956d97d91a"
+      "sha256": "a2b4f1ed6e83df67589f20ef116fe10852c7bb2ee953b781c0954dbfe31102c2"
     },
     "internal/adapters/gitctx/setup_marker.go": {
       "mode": "100644",
@@ -1223,15 +1223,15 @@
     },
     "internal/adapters/sessionrecords/cache.go": {
       "mode": "100644",
-      "sha256": "759cd2b379b543b25fdd44d69e7ec34266d1f4c590b91d290edad5b7797dec73"
+      "sha256": "9325d0debd4d935e1a658ba85c9f5bb5bb4f2be538d8c2b9b7b2d2cf9ca170e5"
     },
     "internal/adapters/sessionrecords/cache_test.go": {
       "mode": "100644",
-      "sha256": "31e2993f6f41dc064888b5550534a6a65621e9cdb7e1a3ea6284e935c1df1742"
+      "sha256": "82facdc21a440e6091f2b44dd4dd995847360bf020940fe8821ef68b92f23658"
     },
     "internal/adapters/sessionrecords/claude.go": {
       "mode": "100644",
-      "sha256": "bfe3cb4c758f45a7904ea224212ec59028fa28e2c3d1bd554a0aa9af4383c667"
+      "sha256": "223549de7b5bcbf699bd3af7a1826a2aded3c60104ed92f0d4569035ed8a9bb6"
     },
     "internal/adapters/sessionrecords/claude_content.go": {
       "mode": "100644",
@@ -1251,7 +1251,7 @@
     },
     "internal/adapters/sessionrecords/claude_test.go": {
       "mode": "100644",
-      "sha256": "e5dd3e73447c156fbb58a10e7ffbfd66768a479901932ddd7fef5ed8bf6d32e0"
+      "sha256": "34a14a1075f287876f571fc34ba424d604d18883c4ca491e3404172bf7e476c7"
     },
     "internal/adapters/sessionrecords/claude_usage_test.go": {
       "mode": "100644",
@@ -1525,6 +1525,14 @@
       "mode": "100644",
       "sha256": "0cad5de422732b276ec77609cbd2cc4106fe16b826bbb715b452034b1a07fbf7"
     },
+    "internal/domain/command_text.go": {
+      "mode": "100644",
+      "sha256": "ea2f58bb9cca248cc40ba45f06fe06f8ce2096742292ad8cfc6eba4e63cac18c"
+    },
+    "internal/domain/command_text_test.go": {
+      "mode": "100644",
+      "sha256": "bac8854fcd008119e478404d23a1e0d0469403ea7143cd166fa2aa58fc93406d"
+    },
     "internal/domain/conversation_manifest.go": {
       "mode": "100644",
       "sha256": "71877278b38e6a2d412dc8bb690cd270e90e403d3d602ffa8e22ccb6f9332842"
@@ -1679,7 +1687,7 @@
     },
     "internal/domain/segment_diagnosis.go": {
       "mode": "100644",
-      "sha256": "53f9b03a0e74c7a1d5e1ba8df81806af38bd3f8c8a8b115462639d99fc194b13"
+      "sha256": "fee229032091ae27e9206dd54e2757a6926f3d93656e60af2920d13fca4c2958"
     },
     "internal/domain/segment_diagnosis_test.go": {
       "mode": "100644",
@@ -1711,11 +1719,11 @@
     },
     "internal/domain/session_segments.go": {
       "mode": "100644",
-      "sha256": "c50a7bc8374a90a9de9c4c7238217ca3f831659b23409d2a04a3ba2458eed736"
+      "sha256": "d18df0e67aad5a7d205b8f057089eb04fe0f1f8094b66e9bcf9ad7fbe8e9c85a"
     },
     "internal/domain/session_segments_test.go": {
       "mode": "100644",
-      "sha256": "a467829367632c82be06f7fe3cb7f3e35fa02791c62f6cedb19454268ebda887"
+      "sha256": "e16e432b07b1df71e98d4b0fc3e96cf61998b482ccdc52f413a310aa18176379"
     },
     "internal/domain/session_upload_record.go": {
       "mode": "100644",
@@ -1866,8 +1874,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "c4844a3531acb0bd3fd2851cae468ad87ababef8",
+  "source_commit": "f13540f282274c8aa78d1809142b11242aa2dd7b",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "e626ce459b31b1a153f2b90d2e55aa2668cbd884",
+  "source_tree": "f15fef73f3d180a9857d745f7134b6c0e5400169",
   "version": 1
 }
