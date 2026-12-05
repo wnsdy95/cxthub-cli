@@ -623,7 +623,7 @@
     },
     "internal/adapters/delivery/cli/githook.go": {
       "mode": "100644",
-      "sha256": "78a12a4931b8271d29f6105c5855e20f0e7c0f210aef4db75ebc21d807e6509f"
+      "sha256": "5321018fd457637b22c50efa74fdb2a64ecdcea50e84835facd93dfbe5c07d71"
     },
     "internal/adapters/delivery/cli/githook_activation_test.go": {
       "mode": "100644",
@@ -759,11 +759,11 @@
     },
     "internal/adapters/gitctx/branch_summary_given.go": {
       "mode": "100644",
-      "sha256": "893732c6a068633f8922461fe225b400e563a235d97806855212f0bab231bfb6"
+      "sha256": "4e4f0c0f62c099d5b6b60b536259ef34d3ed5c53d26a657b0a2918424a97cef8"
     },
     "internal/adapters/gitctx/collector_state.go": {
       "mode": "100644",
-      "sha256": "4b47fb733636827a9e1c2822d15672f7d7391ec949bfc020131ea056d7c05806"
+      "sha256": "c4294b116c021fd412ad29437078d42a0b568b464ad07fbff3677ca4cd26000a"
     },
     "internal/adapters/gitctx/collector_state_test.go": {
       "mode": "100644",
@@ -851,7 +851,7 @@
     },
     "internal/adapters/githooks/githooks.go": {
       "mode": "100644",
-      "sha256": "a6a9f86575458b1fa5875cd7c73e2b53bb6ca990293ec28b2dc54f86feb2b7f7"
+      "sha256": "e5f5afc5a38ac169c7bd55951d13859b2e5783478bc8cbfa43a423ecb084dd03"
     },
     "internal/adapters/githooks/githooks_golden_test.go": {
       "mode": "100644",
@@ -871,7 +871,7 @@
     },
     "internal/adapters/githooks/hook_chain_test.go": {
       "mode": "100644",
-      "sha256": "3ff6e337827eea9b2f7e83d3bec37e7f31906c4d455d1f9119748e40816afc68"
+      "sha256": "21df09c7936a923e166846a4f87abf1ca75d0095078429c8f22bd50aa97183b1"
     },
     "internal/adapters/githooks/hook_input_git_test.go": {
       "mode": "100644",
@@ -911,7 +911,7 @@
     },
     "internal/adapters/hostcheck/hostcheck_windows_integration_test.go": {
       "mode": "100644",
-      "sha256": "174ffabdd75d624ba12e7a0264f29912a5db7a4112651628e05f8bade88d479a"
+      "sha256": "4e76d0243d86b597b95bc91a8fc9605a3e51a958e23222bee4c5566f835476b9"
     },
     "internal/adapters/hostcheck/hostcheck_windows_test.go": {
       "mode": "100644",
@@ -1011,15 +1011,15 @@
     },
     "internal/adapters/platform/fs.go": {
       "mode": "100644",
-      "sha256": "d0ddd55e9d3f4ec70c95240f664561cfffd1f1bbc7c3cacc74441bb6855b8877"
+      "sha256": "919eef3f096ba5d8c99fb1e1d5a607604ac6e45258915c50a9d022255bd21fe0"
     },
     "internal/adapters/platform/fs_test.go": {
       "mode": "100644",
-      "sha256": "7445c34d8e919d54d5dbafdd48a5fb5c16ba432501fef28afa0387ce8b04a40f"
+      "sha256": "8fa06487de105214e976809992f68391ca9048c06fe52b87235419c80d1d1a42"
     },
     "internal/adapters/platform/fs_unix.go": {
       "mode": "100644",
-      "sha256": "0721f249e36f02048f32fb6e14cf4dc442829da9ba1694de281bdcca12211e30"
+      "sha256": "e091ebda41ac755c453694e72884e9d86b387de2726475f61f162ab808bb8c91"
     },
     "internal/adapters/platform/fs_unix_test.go": {
       "mode": "100644",
@@ -1027,11 +1027,11 @@
     },
     "internal/adapters/platform/fs_windows.go": {
       "mode": "100644",
-      "sha256": "51bfc1ce36436efcec2d1a64062ee0ca07c9427aa7cd298bb71bceb774f20fea"
+      "sha256": "d77286d2840fcc0d1dfd0cc5addfcf8952e9ee16de96a2cb96188ac76be6cd5e"
     },
     "internal/adapters/platform/fs_windows_test.go": {
       "mode": "100644",
-      "sha256": "83d6393f49d9286ae220915196155a7feb28d67656f50b47e01c812576834bda"
+      "sha256": "a1d8480cfb455bd66404159194d011e950b837c072bb003e9823f45a1e01a12e"
     },
     "internal/adapters/platform/helper_test.go": {
       "mode": "100644",
@@ -1075,23 +1075,23 @@
     },
     "internal/adapters/platform/open.go": {
       "mode": "100644",
-      "sha256": "1db796ac83651e93c6c5a7362ef8b6b1ad8264147a564a4cb11445f418e47d90"
+      "sha256": "95f853e0d50ad851ae621d93250f22133a0340feb70899c914319ece624273ad"
     },
     "internal/adapters/platform/open_test.go": {
       "mode": "100644",
-      "sha256": "15a58baa089de72cb6918347c39cde1dc546da51849c20b65aba8815f7da4bcf"
+      "sha256": "d88e63a11d4d2653a91c70ef0597082beb83ef2033b3df5680afca5492098669"
     },
     "internal/adapters/platform/open_unix.go": {
       "mode": "100644",
-      "sha256": "d50d777ea588c99b49d477fb5398e6b8105122527cc4823dcc1f736ab03ce130"
+      "sha256": "dd08762e997b9288dfbd519b37d6520685c81cfdb9060714f48a596f8de97db4"
     },
     "internal/adapters/platform/open_windows.go": {
       "mode": "100644",
-      "sha256": "dd145ab84e0dd9d7c77778f384f9ebaefad11a397eabe2ee965b587148d60c9f"
+      "sha256": "b5594814a19da199ca098991e19d9d059f453a98dace2259a340603c75c65be0"
     },
     "internal/adapters/platform/open_windows_test.go": {
       "mode": "100644",
-      "sha256": "e0b561ff72b05f797ae6800ca78cfcad94fa148982668e4206e79acf26370dc7"
+      "sha256": "9db416ee4c3b4de67ac0c032875c2a8fc66bda3bdfc469bbf3c3d88fc9396ea9"
     },
     "internal/adapters/platform/owner.go": {
       "mode": "100644",
@@ -1171,7 +1171,7 @@
     },
     "internal/adapters/providerfs/safe_write.go": {
       "mode": "100644",
-      "sha256": "c93cf1d2c74ddbc4687147a6cd3bc6255e5966ba2ce88439c9e98620a453429f"
+      "sha256": "148f90c71912d04cd36106b0c7666bd3cdb991070a746d052dbca2d9e8779db0"
     },
     "internal/adapters/providerfs/safe_write_test.go": {
       "mode": "100644",
@@ -1231,7 +1231,7 @@
     },
     "internal/adapters/selfupdate/archive_test.go": {
       "mode": "100644",
-      "sha256": "1a93c857fd45dd6798b235a8e2e65a154519571cee854c374dd7d36ab3b27f92"
+      "sha256": "58bbdfb89949dd718cf5038018f0b9e4c76ac6002c4ad8a6135a6fedbd547432"
     },
     "internal/adapters/selfupdate/client.go": {
       "mode": "100644",
@@ -1249,13 +1249,21 @@
       "mode": "100644",
       "sha256": "7324180b6b85cb5271a05987a939bcc4f40bb16cd048bb01d3c632e100de0b80"
     },
+    "internal/adapters/selfupdate/errors_unix_test.go": {
+      "mode": "100644",
+      "sha256": "d2adaeadf912633bda263e13cf2605aa5d9a267af5efc1f57f0299705e60bd3c"
+    },
+    "internal/adapters/selfupdate/errors_windows_test.go": {
+      "mode": "100644",
+      "sha256": "1b5b49903c07dbc7b4d367fd83b2e6e0dae66a8c64790933b2e77f5a2c767bc9"
+    },
     "internal/adapters/selfupdate/helpers_test.go": {
       "mode": "100644",
       "sha256": "9c423402e61b12e192dab2e98c687c4671915eaed61a794746a332f166a0255e"
     },
     "internal/adapters/selfupdate/install.go": {
       "mode": "100644",
-      "sha256": "e51fe5caa42e81bf9bde7a66d292a5ca3b66cacfc13369e9548ec0e913e4fe91"
+      "sha256": "5aaadff47c6c407c42bbab64862afbb81790ec90e604c83fe56a427e0946fbdc"
     },
     "internal/adapters/selfupdate/install_test.go": {
       "mode": "100644",
@@ -1351,7 +1359,7 @@
     },
     "internal/adapters/sessionrecords/cache.go": {
       "mode": "100644",
-      "sha256": "3b370991bde9af6defd177139e9f44abbe79e5b864d817cff91510f3e0d6ab98"
+      "sha256": "c7a7427f6991b3a19dd6d1f7ebe1e41e1a0a6b2dd274d8fbf81ffb651995bcb5"
     },
     "internal/adapters/sessionrecords/cache_bytes_test.go": {
       "mode": "100644",
@@ -1455,7 +1463,7 @@
     },
     "internal/adapters/storage/file_store.go": {
       "mode": "100644",
-      "sha256": "de8c640be820f77900e736be806bd8ba356e521dcf72a8c83e2b35f14cbd7d47"
+      "sha256": "8c4b27e34b6b32dda4ba84fec5d4e18a1d74178f7f3dca957ef75648cbf0ad7c"
     },
     "internal/adapters/storage/mutation_lock.go": {
       "mode": "100644",
@@ -2057,6 +2065,18 @@
       "mode": "100644",
       "sha256": "fa2198775128ad22ef1949744ae2fa73dbb8e11bd97a0cb52383cfecd0ff1f96"
     },
+    "internal/windowsintegration/doc.go": {
+      "mode": "100644",
+      "sha256": "10e5103139e4bb32a574b6cb4041eba77e068c733d659ee542a0e352e3bc91f6"
+    },
+    "internal/windowsintegration/durability_test.go": {
+      "mode": "100644",
+      "sha256": "dc2af31132ad9e5b76397d725b09c6e9dd63b231d3f49bdb4774a3fd0884f515"
+    },
+    "internal/windowsintegration/helper_test.go": {
+      "mode": "100644",
+      "sha256": "e256a8096f3c75c562c48bdbb96122785c8ca14c72fd8ca618df918185e27690"
+    },
     "schemas/cir.schema.json": {
       "mode": "100644",
       "sha256": "58c59796e638107d48d5cc69761ac32e566f28b4e099d376e180c892b532d43b"
@@ -2070,8 +2090,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "09141526757c60c00744366401b48b9a9e8e3c14",
+  "source_commit": "7043ebf42b0ee1514f2498aacd4f2986301700b2",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "207e391c70ef7bce708f7e97944ef95f85d70654",
+  "source_tree": "c0117929cebfa16a1540e7c9ffb3dc815739c450",
   "version": 1
 }
