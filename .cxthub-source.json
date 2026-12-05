@@ -131,7 +131,7 @@
     },
     "cmd/cxt/segments_test.go": {
       "mode": "100644",
-      "sha256": "ca4c630556e80f3da19d508f22570d15bbb8060f66eddc442364d7919c6242ad"
+      "sha256": "bb71fb2198c9bd3622c5de45cb3bf6abf60fcc0347ed7077103eae393391c50c"
     },
     "cmd/cxt/self_update.go": {
       "mode": "100644",
@@ -1135,7 +1135,7 @@
     },
     "internal/adapters/selfupdate/install_test.go": {
       "mode": "100644",
-      "sha256": "5997a51432cb58019afa3eeaad5af67f6cb2cdc02b59d48e34039636e44791a0"
+      "sha256": "c2b81feaa747a70a8f643d8327c99a104a9fdb16e54b0c522dd3cf9323322ff6"
     },
     "internal/adapters/selfupdate/locks_test.go": {
       "mode": "100644",
@@ -1159,7 +1159,7 @@
     },
     "internal/adapters/selfupdate/sandbox_test.go": {
       "mode": "100644",
-      "sha256": "def2fe777e6d825a3a45299796521cbd9046201416fb39231adde6d0895d4657"
+      "sha256": "3fcac9d3c4eeefa3b4db73b99edb564b89dce2a41dbc3b429c8ec9371fdfa5a8"
     },
     "internal/adapters/selfupdate/signers.go": {
       "mode": "100644",
@@ -1894,8 +1894,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "ab6697ed4de2c7138e0295848a504c7ce9b1a40c",
+  "source_commit": "e86457d1d73d004da0b0069f140fbc82bb63b6d0",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "ae02585c95c276ceb18c8db0d8312a5b367dd6c2",
+  "source_tree": "3294a4c263c724985c3d2b6b5a6d9048e2addbe2",
   "version": 1
 }
