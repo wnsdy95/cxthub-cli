@@ -27,7 +27,7 @@
     },
     "README.md": {
       "mode": "100644",
-      "sha256": "e727f01e7d08ade3189718e871360b4a34365ce5662eccf1fcae3b161b73cfcc"
+      "sha256": "1aeaa1ed4e89a3d16ba1d8d7c65a66cc0ee2f85b08c5ab821893986982d9c66b"
     },
     "SECURITY.md": {
       "mode": "100644",
@@ -71,7 +71,7 @@
     },
     "cmd/cxt/doc.go": {
       "mode": "100644",
-      "sha256": "b6781e8da2e3bfec00d2aa2f2d6c5ffbc174bfa0106c35b9370fadfa472b1f32"
+      "sha256": "115cba14b0f43e5d2d78fd94763b87329062b8b365ee1dbbc13f0c36efc49e62"
     },
     "cmd/cxt/doc_test.go": {
       "mode": "100644",
@@ -583,11 +583,11 @@
     },
     "internal/adapters/delivery/cli/commands.go": {
       "mode": "100644",
-      "sha256": "5dcadb7e89b4885223495e3ce4afa28a4865f803e374617ab3ad0a6244d62601"
+      "sha256": "b2f7239f2451af5676e39df4869b2b11ef9ade16c0f2995bf8444b0d48d22f16"
     },
     "internal/adapters/delivery/cli/commands_test.go": {
       "mode": "100644",
-      "sha256": "6406ea4d00d19759c953b227a4a78700765575d6ceef93acd4d9d8527db38ea8"
+      "sha256": "1255fdf4a5cda3513f12deb606e3a61d089d91e91e37c60902e35443b7a03d71"
     },
     "internal/adapters/delivery/cli/detached_test.go": {
       "mode": "100644",
@@ -624,6 +624,10 @@
     "internal/adapters/delivery/cli/githook_activation_test.go": {
       "mode": "100644",
       "sha256": "90b381ccfbe5b2330d9e679c1f2eb51a638e478d7f16671e0968349aa9600b89"
+    },
+    "internal/adapters/delivery/cli/help_docs_sync_test.go": {
+      "mode": "100644",
+      "sha256": "bf6fd856f75e30adf94564cdaa3c7351e64e63e4f56e3336361a21d352cd846f"
     },
     "internal/adapters/delivery/cli/orphan_recovery_test.go": {
       "mode": "100644",
@@ -1962,8 +1966,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "81df0e4e2f2b2a074f97a3928308c6a0d88e005a",
+  "source_commit": "84f11e870f66505a08578e029e7be1c7b6683b93",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "2730dfffeb2641f63195db40ae1e3e08109bd032",
+  "source_tree": "fb36a2b51ab5a568e95f8e2ca7337b89eda54506",
   "version": 1
 }
