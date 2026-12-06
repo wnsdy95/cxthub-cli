@@ -687,11 +687,11 @@
     },
     "internal/adapters/delivery/cli/segments.go": {
       "mode": "100644",
-      "sha256": "b0fe8c528b61333f495091bdc506b1896ee94c728f2d88fcc00c495826482462"
+      "sha256": "2a53125f327613ae1f83ba0992d646d6f3bb52618e335935de3a9ca066c06205"
     },
     "internal/adapters/delivery/cli/segments_test.go": {
       "mode": "100644",
-      "sha256": "7baf13cba219686b67d0496115b3f4053654f3f041239b63a97b6d8ff899c3db"
+      "sha256": "a899d7366d435eec4c91520fa37983923700f690d9238a102cd5aebaf2ec49bc"
     },
     "internal/adapters/delivery/cli/settings_backup_test.go": {
       "mode": "100644",
@@ -855,7 +855,7 @@
     },
     "internal/adapters/gitctx/session_lock.go": {
       "mode": "100644",
-      "sha256": "16cb5e57f94b638a207e2d67d83fd0c4c19e2802fb01d044bbe0f544cbb2337d"
+      "sha256": "0e75438c61a39483889e337dcf05b041e6932863fd154a2f57b7128cd551b5db"
     },
     "internal/adapters/gitctx/session_lock_test.go": {
       "mode": "100644",
@@ -1623,7 +1623,7 @@
     },
     "internal/app/segment_upload.go": {
       "mode": "100644",
-      "sha256": "61435ead1ea067ca6fa44feb95f29df30cf6b7991a20a65782e2d1ce602fcdfb"
+      "sha256": "0771f17fd06c58d0310aba691471bff2e01abf15f888491fe084230b99a16239"
     },
     "internal/app/segment_upload_pipeline_test.go": {
       "mode": "100644",
@@ -1631,7 +1631,7 @@
     },
     "internal/app/segment_upload_race_test.go": {
       "mode": "100644",
-      "sha256": "1c376fc89c5b5988cb27e2bb7f0a3b768239757ac6007e7490249f3da4a6cc7e"
+      "sha256": "c1431093193ba7019f25a89e8d0224e1db84e3a7df9ef7727a1f4153152b80c8"
     },
     "internal/app/segment_upload_records_test.go": {
       "mode": "100644",
@@ -1679,7 +1679,7 @@
     },
     "internal/domain/anchored_session_upload.go": {
       "mode": "100644",
-      "sha256": "415110fcac413604478ed9f51a09849b1662c36c830f1a5527477537a9769a2f"
+      "sha256": "1619b76cfcbf6b564a08c2a6a58f363bbc3dacaf7200fdd0fc4398eff33ab403"
     },
     "internal/domain/anchored_session_upload_test.go": {
       "mode": "100644",
@@ -2138,8 +2138,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "23dc2748b12a3121de8d68beb13969ba794e51cd",
+  "source_commit": "9a1dbac428f3871755a9435778718b09c3e8e5a9",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "179cb92f1eadf983a58f48f992049100a8818a2f",
+  "source_tree": "45ed762836abeeb8f4947caeb88394ff6603e82c",
   "version": 1
 }
