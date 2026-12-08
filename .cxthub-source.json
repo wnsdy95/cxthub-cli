@@ -155,7 +155,7 @@
     },
     "cmd/cxt/tracked_cxt_test.go": {
       "mode": "100644",
-      "sha256": "3d0311afd90a48c37b19aded4adcd77e82d172a694097ce04e1935d5b1e3c095"
+      "sha256": "68cc3e56fd59feb26a1e62c90126b4ec7380a47b29f9431ed999662f338809f6"
     },
     "cmd/cxt/update_check_route_test.go": {
       "mode": "100644",
@@ -295,7 +295,7 @@
     },
     "internal/adapters/agenthooks/repositories_test.go": {
       "mode": "100644",
-      "sha256": "294ad3bca912419cbe849fa9d65e49d67e4b5842f442bad78d014251eb7ef26f"
+      "sha256": "5c6597d52573d82531f419d952261e49b87f4f890d9459e64e65c57c09488ba1"
     },
     "internal/adapters/agenthooks/settings.go": {
       "mode": "100644",
@@ -2210,8 +2210,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "4588a798157f3715a71c8158ab8c222ed50f3e5d",
+  "source_commit": "0def2aa8c94d6e6dd5d224d694d59e1525658efe",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "629bc4e2adc7929143bc5dc596d56837f546c099",
+  "source_tree": "efc9124302676a98758356b9e1c3768489ed92f1",
   "version": 1
 }
