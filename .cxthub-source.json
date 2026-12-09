@@ -2195,7 +2195,7 @@
     },
     "internal/windowsintegration/helper_test.go": {
       "mode": "100644",
-      "sha256": "e256a8096f3c75c562c48bdbb96122785c8ca14c72fd8ca618df918185e27690"
+      "sha256": "c215e4b016fd4234323d15a05a273411f14c1cf78c07e87e9f5972e48589ad3b"
     },
     "schemas/cir.schema.json": {
       "mode": "100644",
@@ -2210,8 +2210,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "0def2aa8c94d6e6dd5d224d694d59e1525658efe",
+  "source_commit": "90a3463d191fe3b15cf52a663bb841f351facc47",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "efc9124302676a98758356b9e1c3768489ed92f1",
+  "source_tree": "65a0b782dad51f90305cd60e915045791e01974d",
   "version": 1
 }
