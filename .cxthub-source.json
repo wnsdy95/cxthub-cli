@@ -1349,6 +1349,10 @@
       "mode": "100644",
       "sha256": "7324180b6b85cb5271a05987a939bcc4f40bb16cd048bb01d3c632e100de0b80"
     },
+    "internal/adapters/selfupdate/e2e_windows_test.go": {
+      "mode": "100644",
+      "sha256": "c5713306949f8fe17c37a400b6a85c6b83dd1359fc4e308ef5d191438dad6f88"
+    },
     "internal/adapters/selfupdate/errors_unix_test.go": {
       "mode": "100644",
       "sha256": "d2adaeadf912633bda263e13cf2605aa5d9a267af5efc1f57f0299705e60bd3c"
@@ -1476,6 +1480,10 @@
     "internal/adapters/selfupdate/sys_windows.go": {
       "mode": "100644",
       "sha256": "1dc13e35fdc0a68a1a0c052d2b9a08a0e5485674e47e38290570a618ab1c0452"
+    },
+    "internal/adapters/selfupdate/update_e2e_windows_shape_test.go": {
+      "mode": "100644",
+      "sha256": "b8e8ee3a38800906c6ffc0f6af9cafa0134c5e2cac1bb1ad3d147f5bb38326b8"
     },
     "internal/adapters/session/claude_materializer.go": {
       "mode": "100644",
@@ -2282,8 +2290,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "97d1d93071838965c54955aff7ac78ec9a240589",
+  "source_commit": "6d1f3dadfd201c66981c34d5b277d3d1c9668040",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "cea56285750d1368d8c5d3a1984b9f1b68c5fb95",
+  "source_tree": "74be012c7d6bf9c8b26c601948c79ba6d3779f64",
   "version": 1
 }
