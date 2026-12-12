@@ -167,7 +167,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "d69040a7c9f8dc455db3c6e081725cefec863f3372c04c38b8364788152fdf16"
+      "sha256": "2163f8dfc63b85059cd2b54aa74c6bc6cd5cdb73a962abf4606d00a7ac6e618a"
     },
     "go.mod": {
       "mode": "100644",
@@ -715,7 +715,7 @@
     },
     "internal/adapters/delivery/cli/root.go": {
       "mode": "100644",
-      "sha256": "c0b71cd813b09ca6109fa26d9b15f77916fe2181c54370a9dcca62f1124f64f1"
+      "sha256": "6d541aa82aef2da377815873af928c0994d6b85d5514792893e737c6be340eae"
     },
     "internal/adapters/delivery/cli/root_help_test.go": {
       "mode": "100644",
@@ -759,7 +759,7 @@
     },
     "internal/adapters/delivery/cli/setup.go": {
       "mode": "100644",
-      "sha256": "3c53e6baa00745a624cacfc624d0ca5f82168192852c73b675eb2aac2dee2f18"
+      "sha256": "8c1d2e39d7140c314e40889e3f37f42266396301fc9acec47fd1c32f54fdc3ed"
     },
     "internal/adapters/delivery/cli/setup_github_test.go": {
       "mode": "100644",
@@ -767,7 +767,7 @@
     },
     "internal/adapters/delivery/cli/setup_hooks_test.go": {
       "mode": "100644",
-      "sha256": "e6382d7736286dc3cce70d87bce6fcf3ec6f5ca1d171fdd28de50f30fee0b24d"
+      "sha256": "d887785f9b4cad98671357492445f5724e6069a5f4abff55a35dd53423805dc6"
     },
     "internal/adapters/delivery/cli/setup_mcp.go": {
       "mode": "100644",
@@ -2294,8 +2294,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "edf5348362ec8814c22d9cd46587a0f56b9d7827",
+  "source_commit": "427081474bbd0ab85eccc0ce617e4c48cd7193e1",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "9b289e3ddeafa5a7ba4d85fbe6c871f2187426c8",
+  "source_tree": "76b5ef1aae8e0cec18826994bbecaa427dec73ee",
   "version": 1
 }
