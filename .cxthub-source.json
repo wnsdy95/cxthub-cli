@@ -183,7 +183,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "1a2be4b4cad5aa6b96fecf20bb3ae4de04a5da8c41b14ee11e46f3e49acd5e45"
+      "sha256": "786ca2609f3175d94fa8db5dd1efd6e810c2b4d03189335b786796c67b377ca2"
     },
     "go.mod": {
       "mode": "100644",
@@ -787,7 +787,7 @@
     },
     "internal/adapters/delivery/cli/update.go": {
       "mode": "100644",
-      "sha256": "6aae69f9daacb2e1547fd4459e83a99ff55ff8d54af7b51f5da74ce79009afd5"
+      "sha256": "03d5bc84d9dbae83ac0a7311f9cf59037d38b3bd42001985a9a441296c174280"
     },
     "internal/adapters/delivery/cli/update_test.go": {
       "mode": "100644",
@@ -1325,6 +1325,14 @@
       "mode": "100644",
       "sha256": "58bbdfb89949dd718cf5038018f0b9e4c76ac6002c4ad8a6135a6fedbd547432"
     },
+    "internal/adapters/selfupdate/archive_zip.go": {
+      "mode": "100644",
+      "sha256": "fb3f503066d4ff906dca3741069b5e64d2e53aaade7bbd1bd6141570b183d9d5"
+    },
+    "internal/adapters/selfupdate/archive_zip_test.go": {
+      "mode": "100644",
+      "sha256": "d6dfbed6bf90d8c28859986155c5312fb47a2759f8faaec5087a8c4c484da82d"
+    },
     "internal/adapters/selfupdate/client.go": {
       "mode": "100644",
       "sha256": "9f9c8e555d54d72332a09eaef5d85155f93d26f8c49d5c529ee719b21ac7accf"
@@ -1351,19 +1359,35 @@
     },
     "internal/adapters/selfupdate/helpers_test.go": {
       "mode": "100644",
-      "sha256": "9c423402e61b12e192dab2e98c687c4671915eaed61a794746a332f166a0255e"
+      "sha256": "630e5b1d462a8ac46706f96747eccd08711de19f98d5ef176590aa1fd4bedbdd"
     },
     "internal/adapters/selfupdate/install.go": {
       "mode": "100644",
-      "sha256": "5aaadff47c6c407c42bbab64862afbb81790ec90e604c83fe56a427e0946fbdc"
+      "sha256": "c955a02e53471c85b125283b60f2de5fd691c8ae7648db83a2408b5c7c78e7ec"
     },
     "internal/adapters/selfupdate/install_test.go": {
       "mode": "100644",
-      "sha256": "b1babcac0ee6ab4d5f208ead5e9238c9bc114c264e081af91d8eb835e1cc6628"
+      "sha256": "e48a7287a38abe897c73962261c02a2e121a14541e0c4d0c4891cd4d5875f2e1"
+    },
+    "internal/adapters/selfupdate/install_windows_shape_test.go": {
+      "mode": "100644",
+      "sha256": "f5db85fcb7b7ed2ba0f01f3f8e9228ee3e614256b67aecc96fdbe4095e09107f"
+    },
+    "internal/adapters/selfupdate/location.go": {
+      "mode": "100644",
+      "sha256": "035495696e8687cfd29354225135336f755ea60bafa698f151afe22d2f6b1af6"
+    },
+    "internal/adapters/selfupdate/location_test.go": {
+      "mode": "100644",
+      "sha256": "eac20f6bc0ccd6d31d4d457c4ec8db363748e165db89193351716f5ffb036d8b"
     },
     "internal/adapters/selfupdate/locks_test.go": {
       "mode": "100644",
       "sha256": "257d599d59d4b15b9fc653c65927a2c2b24982b5def85cce083fe20319c14e8b"
+    },
+    "internal/adapters/selfupdate/main_test.go": {
+      "mode": "100644",
+      "sha256": "cb6504a10cfa1990051010fa91b4add978e0129e15530006620515f1af961d1a"
     },
     "internal/adapters/selfupdate/platform_darwin.go": {
       "mode": "100644",
@@ -1371,7 +1395,15 @@
     },
     "internal/adapters/selfupdate/platform_other.go": {
       "mode": "100644",
-      "sha256": "4ca98318d9c482b542d01c379a29ccbf0d3b6d4af0fc124e6625c21d9ce2d91d"
+      "sha256": "72c7e10eec9dd39e11a99a1fff4de27a48321291faea46cb1e86670f36e2e320"
+    },
+    "internal/adapters/selfupdate/platform_windows.go": {
+      "mode": "100644",
+      "sha256": "893af552feeaba97b01ea7a6b229f8896c259d190b5d52783963b5da9707ac63"
+    },
+    "internal/adapters/selfupdate/policy_windows.go": {
+      "mode": "100644",
+      "sha256": "1471bb281a8d4cb3c37991b90954b05902aff8929b7a72157f1b780cb7586d2f"
     },
     "internal/adapters/selfupdate/refused_test.go": {
       "mode": "100644",
@@ -1391,11 +1423,11 @@
     },
     "internal/adapters/selfupdate/smoke.go": {
       "mode": "100644",
-      "sha256": "0ec94ef6a81fb3b26c169033b98323d19509b2b28e32c9d41cde2137974cec64"
+      "sha256": "201bef6b353ac64c4c063c212aa6f9c16ab09f156aff10be7fdfb951b721eec4"
     },
     "internal/adapters/selfupdate/smoke_test.go": {
       "mode": "100644",
-      "sha256": "cebbe41717afe7ca655b39e8346463376e3afa19ff11e28fc79fa0673e512311"
+      "sha256": "053e49fa0974d5c46956c82ee2e10a39d40c90574bfd3fb273087bcf64254690"
     },
     "internal/adapters/selfupdate/sshsig.go": {
       "mode": "100644",
@@ -1407,7 +1439,7 @@
     },
     "internal/adapters/selfupdate/state.go": {
       "mode": "100644",
-      "sha256": "062e7675b160b2d741b06d058dd2498720b1e6bea5b235b19ec3fd56920e2b64"
+      "sha256": "f0c692e3939207364e49840bf9c5bf4e820316357a366ad7c6ab9468269300c4"
     },
     "internal/adapters/selfupdate/state_test.go": {
       "mode": "100644",
@@ -1419,15 +1451,31 @@
     },
     "internal/adapters/selfupdate/state_windows_test.go": {
       "mode": "100644",
-      "sha256": "3a7d4cb90aa90b99f12fe79d3f791a79d2f4ff6a53d36f08ea6fa62c40b74498"
+      "sha256": "11ed61d56a901e36c2fc7d364a1eaa6d165ba4af04cbacd3a0a5ba32d7cde4e4"
+    },
+    "internal/adapters/selfupdate/swap.go": {
+      "mode": "100644",
+      "sha256": "28a9115311ad8ca4ef0cd3af99825e3690568088a34cdf45b2774b41ba707982"
+    },
+    "internal/adapters/selfupdate/swap_test.go": {
+      "mode": "100644",
+      "sha256": "c5df1543be3100369c771228c3ec2e3859ae01c923ec2df646b45fb84ce97f74"
+    },
+    "internal/adapters/selfupdate/swap_windows.go": {
+      "mode": "100644",
+      "sha256": "53ee1f6ccd5fe31c1c9d0ae4682dfcbd10587ed8cbf084e18312eddf55a62927"
+    },
+    "internal/adapters/selfupdate/swap_windows_test.go": {
+      "mode": "100644",
+      "sha256": "51abad2c4c8b9116c7715dd3d759a136664223eddc1fa2921f957686b313f890"
     },
     "internal/adapters/selfupdate/sys_unix.go": {
       "mode": "100644",
-      "sha256": "3e5694e082edc1316ef336f266d0c270e94540474a94d0f5e744c9fa97d3b45d"
+      "sha256": "64e5648197934c51885d68dd1e1af7c8a6a06cd9d08ccd9e7db791b92a714031"
     },
     "internal/adapters/selfupdate/sys_windows.go": {
       "mode": "100644",
-      "sha256": "aefc06cdf82d9aee83cc9a6cc0c26d640ca6afe67774b606b49aab928bc01b8b"
+      "sha256": "1dc13e35fdc0a68a1a0c052d2b9a08a0e5485674e47e38290570a618ab1c0452"
     },
     "internal/adapters/session/claude_materializer.go": {
       "mode": "100644",
@@ -1715,7 +1763,7 @@
     },
     "internal/app/self_update.go": {
       "mode": "100644",
-      "sha256": "5c614ad864a7c87a3e5060a0b91e76a7cd7f272fe32b26df127340987f64540e"
+      "sha256": "af2cf794fb0f2259130bb8309fa146559762335c7885510b0d1fd974200480e0"
     },
     "internal/app/self_update_consent_test.go": {
       "mode": "100644",
@@ -1731,7 +1779,7 @@
     },
     "internal/app/self_update_test.go": {
       "mode": "100644",
-      "sha256": "61852064b66c96fd6efae50eea064426afeda064c7801796097c017763df753a"
+      "sha256": "67e1887fd2f0c4967ca27882331eaeba98362ffea4193d923b30e92d1ef237ba"
     },
     "internal/app/sync_repo.go": {
       "mode": "100644",
@@ -2011,11 +2059,11 @@
     },
     "internal/domain/self_update.go": {
       "mode": "100644",
-      "sha256": "d3b7e19c914ff6c7005816f38218ca5331bb0ccff10044fae811e7f46ea8eb12"
+      "sha256": "da00a2dae0e6424611f9c5e2c6c09fa12894b11096689e8bb378b331ea87f088"
     },
     "internal/domain/self_update_test.go": {
       "mode": "100644",
-      "sha256": "9a1ec36cfe7f9041cae2ca80f46528d87f7bf6268dde17b87a3c98a335ce3a46"
+      "sha256": "6e3d830941a0a8c33c82fbd0f0eb056f1c36b5093ca961bc2cd999fc64e8d9da"
     },
     "internal/domain/session_content.go": {
       "mode": "100644",
@@ -2234,8 +2282,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "0394e6bdee7bf252aef005da1e0c8a69daf7a98f",
+  "source_commit": "21cbd9ff6f9ce7b4c7256f95b6833203c799392b",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "4f582361a025db973bc63ea34fa8d6b1fe82e6ff",
+  "source_tree": "af4c4c892592787edba578d597c84df9fde47439",
   "version": 1
 }
