@@ -355,7 +355,7 @@
     },
     "internal/adapters/backendclient/backend_client.go": {
       "mode": "100644",
-      "sha256": "a9bac34af340f24ad0e9af114b30b9685bb72f5cfbb33e4e43af23939cdc9314"
+      "sha256": "0febc5a4a5765fa8d0fc9368ffe11e2de565e49bf42efd612951215f910cfd0a"
     },
     "internal/adapters/backendclient/backend_client_response_test.go": {
       "mode": "100644",
@@ -467,7 +467,7 @@
     },
     "internal/adapters/backendclient/http_error_test.go": {
       "mode": "100644",
-      "sha256": "6d99a32bd3ca5e66e070dfe5af3a32d34761de51c2c30fc40c05be210d596548"
+      "sha256": "58026b7cc27271cfa27650a5c8fc10a7451e326ab287b8f3e7b3c33d995e4252"
     },
     "internal/adapters/backendclient/repo_origin_test.go": {
       "mode": "100644",
@@ -2306,8 +2306,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "24cf8c736c81445581423df9d6e5e0ecc17c7250",
+  "source_commit": "d7e3ee6e0a72a6b0c364e829ae7797c46262afa7",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "0177a7a5c9dd3d1195c50b4728c1d1a9e50dff7f",
+  "source_tree": "ece484e05eab1215dbb4ecb1977119354559c3f9",
   "version": 1
 }
