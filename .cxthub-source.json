@@ -915,11 +915,11 @@
     },
     "internal/adapters/gitctx/repository_roots.go": {
       "mode": "100644",
-      "sha256": "da173f90df3071f8f0bad3f0f8a0de49ec3b8ee3f4c5ff7602abadf100a97fc0"
+      "sha256": "f9ffb6aa0b308d9a2df12d09ff4f6c5b1552dff09a7d2b65cdab79b2c92f32d2"
     },
     "internal/adapters/gitctx/repository_roots_test.go": {
       "mode": "100644",
-      "sha256": "38a7251cb2512f00571c1a478427cdaecdc87b8ca2cf2d9289a617c5a18f68d3"
+      "sha256": "e79602abc3a665396f3cefe3f77da1c36eeb8bf8b77ab9225e56f7e542a2d2c5"
     },
     "internal/adapters/gitctx/session_git_records.go": {
       "mode": "100644",
@@ -1543,7 +1543,7 @@
     },
     "internal/adapters/sessionrecords/claude.go": {
       "mode": "100644",
-      "sha256": "5d18209a033b83a994ccbf29b8af3f24ee77b31389f36006d071c6d39cf2c0ff"
+      "sha256": "9c929beafee1e0519ff94c75bf7a21a6932e715242086a713d73c6eba74f3b8e"
     },
     "internal/adapters/sessionrecords/claude_content.go": {
       "mode": "100644",
@@ -1575,7 +1575,7 @@
     },
     "internal/adapters/sessionrecords/codex.go": {
       "mode": "100644",
-      "sha256": "52de65ca2dead4a016454c6afc09c295aa9ab9436788ca6560ad3048f24333c7"
+      "sha256": "62e60fbdf48a6b64b68fcc74ddc2bd205ff12f5f1c152f9f0f1e8d4aca241671"
     },
     "internal/adapters/sessionrecords/codex_content.go": {
       "mode": "100644",
@@ -1587,7 +1587,7 @@
     },
     "internal/adapters/sessionrecords/codex_incremental.go": {
       "mode": "100644",
-      "sha256": "db98c6d6e95407ac0a7fb656f6c0ee28ee5061b2534eaa3393227eca0712f832"
+      "sha256": "a06f6486bc5453dd197c571f4dde35e91fa539c3ac37de629c273875088bf45c"
     },
     "internal/adapters/sessionrecords/codex_incremental_test.go": {
       "mode": "100644",
@@ -1607,11 +1607,15 @@
     },
     "internal/adapters/sessionrecords/codex_test.go": {
       "mode": "100644",
-      "sha256": "6c9b2a975d13ff4fc55151df319581d107fd689a64e72468164701f07144fae2"
+      "sha256": "f7e49b8ca55ed1a8da7f548e27ed07b38ea56cac82d5c87d9caa95687ad9a641"
     },
     "internal/adapters/sessionrecords/content_version.go": {
       "mode": "100644",
       "sha256": "a01006a6a1265a62d8540721fc2a858c0b83c8cd2c926e118e0cd3ac3fa90158"
+    },
+    "internal/adapters/sessionrecords/linked_worktree_test.go": {
+      "mode": "100644",
+      "sha256": "31339057fc1fb29441f064eab7e3bc7e6eef41d1de36ca37829458b3a03b4b06"
     },
     "internal/adapters/sessionrecords/part_scrub.go": {
       "mode": "100644",
@@ -1739,11 +1743,11 @@
     },
     "internal/app/segment_report.go": {
       "mode": "100644",
-      "sha256": "2cf77c435cd1e0e2980fdfbb6adb1005f3534a7d86da6ee7c98bbccef865da96"
+      "sha256": "d4be6c37f879dd79c6f06d34b8c5a7cb044803ad6f9c61cb0cc48886131ec9b0"
     },
     "internal/app/segment_report_test.go": {
       "mode": "100644",
-      "sha256": "9c96b992634035510cf205f2952cb6eb3784d01c222f940edb2a72347f64f698"
+      "sha256": "6df01fc06368c85e5ef531c8cac8122b31b0ca79f03767705dd7f2528ab02f7b"
     },
     "internal/app/segment_root_copy_test.go": {
       "mode": "100644",
@@ -2115,7 +2119,7 @@
     },
     "internal/domain/session_segments.go": {
       "mode": "100644",
-      "sha256": "c36351a687527300ebc329b8d66165bc858a26a70b1aee86c842be2c62516d31"
+      "sha256": "22a832f49792f535f3b32d847429a8b7cfeaf73da459afb483a308154e42e816"
     },
     "internal/domain/session_segments_test.go": {
       "mode": "100644",
@@ -2306,8 +2310,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "815c2f68801cfc1634826f8f746374aa80a31f8f",
+  "source_commit": "341a1d7b71d729d8f1ef7c42805fcea8c78442d3",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "adea2b9894a4f19b8d5e053d0201dab69db0f739",
+  "source_tree": "af12a79613fbae202d2278ede682d7588755f552",
   "version": 1
 }
