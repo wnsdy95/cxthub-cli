@@ -851,11 +851,11 @@
     },
     "internal/adapters/gitctx/commits_on_origin.go": {
       "mode": "100644",
-      "sha256": "a446333772a29e9cefbd013b1d6a0726c86a041431bcb2b6ea05c75386f7a2b6"
+      "sha256": "b93d176c6a2a082f1b9ae5ecf9b12a0c6b951b550459fa8f6a1f0a2141298038"
     },
     "internal/adapters/gitctx/commits_on_origin_test.go": {
       "mode": "100644",
-      "sha256": "30c291d4e2b5ffc7a6fd9dc7aec468f6d933fbd0e718a1575b75eb8c885fc997"
+      "sha256": "5ed800e95dd0c1ea93d63f90b571a1990ba7fe481fa52993e824b7b5f7c58cab"
     },
     "internal/adapters/gitctx/doc.go": {
       "mode": "100644",
@@ -1695,7 +1695,7 @@
     },
     "internal/app/segment_care.go": {
       "mode": "100644",
-      "sha256": "432ad02e2df93495dd10e5f5e5fdce52a221a949072c42f5ba336a84f6dc66a7"
+      "sha256": "925b062fb9a5a1174559e6a57d032739415ea7d1b50693a62466fe8b9699e070"
     },
     "internal/app/segment_collect_test.go": {
       "mode": "100644",
@@ -1727,7 +1727,7 @@
     },
     "internal/app/segment_removal_test.go": {
       "mode": "100644",
-      "sha256": "08c13be014f4c3c9b37894c93c599c7d867d7140cb421612f4c3d8920639f9a1"
+      "sha256": "3d2cb32062a502e5051c3978fa8b1aaf776fc82857e884e54d876d264c5bec3c"
     },
     "internal/app/segment_report.go": {
       "mode": "100644",
@@ -2298,8 +2298,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "2f6f93b8b813323aabb301ebe7a42a8c6410078e",
+  "source_commit": "647982f1a6cfb20d4d67373273df99b17372ada3",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "88ba3a625243323fce7d82ca88e26bc69883d2bc",
+  "source_tree": "97e9d4c8d6b9273be4f88590fdc37bd07a20544b",
   "version": 1
 }
