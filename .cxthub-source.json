@@ -923,11 +923,11 @@
     },
     "internal/adapters/gitctx/repository_roots.go": {
       "mode": "100644",
-      "sha256": "f9ffb6aa0b308d9a2df12d09ff4f6c5b1552dff09a7d2b65cdab79b2c92f32d2"
+      "sha256": "cb04166ce803061cf1af687fcdee7cc3f9fdfb1370e43684662cdde5dcd2b303"
     },
     "internal/adapters/gitctx/repository_roots_test.go": {
       "mode": "100644",
-      "sha256": "e79602abc3a665396f3cefe3f77da1c36eeb8bf8b77ab9225e56f7e542a2d2c5"
+      "sha256": "431eecfe4686b2d07030a6d6abc3d84bdb08238cff343f2668aca3966af8f184"
     },
     "internal/adapters/gitctx/session_git_records.go": {
       "mode": "100644",
@@ -1659,11 +1659,11 @@
     },
     "internal/adapters/storage/session_uploads.go": {
       "mode": "100644",
-      "sha256": "77ba5b5b2ffb1ceeb3b3755352edb9280bb3f9c13033cc91951eebbc2aa4a548"
+      "sha256": "6c81419f1ae29db097e9be512409ef5db0b6a8b652cc70de744fa52e98980c19"
     },
     "internal/adapters/storage/session_uploads_test.go": {
       "mode": "100644",
-      "sha256": "e7077eb54c77b2d33b9baa7d11834902c9124e6103be84d791b3a6ca26ffa479"
+      "sha256": "012974fd577d667eea301aa32fda3b1cdf95fb33a826647fa625741a05e3fed6"
     },
     "internal/app/branch_ids.go": {
       "mode": "100644",
@@ -2318,8 +2318,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "f9e0e1211b1822c11e0b26c6049a916d5fd3c18f",
+  "source_commit": "5bb401fec1664685f7be30a2b44e05fb5dee7027",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "0b550821481dc668d18d7da1862df841e70c8885",
+  "source_tree": "ac8a90924c926659f01ee9b9e0567b42f20edb4a",
   "version": 1
 }
