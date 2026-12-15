@@ -124,9 +124,10 @@ func TestDiagnosisNamesEachThingThatDoesNotFitWithItsFix(t *testing.T) {
 				Content: SegmentContentNotUploaded, ContentReason: ".cxtsecrets is not UTF-8 text, so nothing is uploaded until it is saved as UTF-8"})
 		}, "conversation-not-uploaded", true, "cxt segments push claude session-1", "the last upload of claude session-1 from this computer went up without its conversation: .cxtsecrets is not UTF-8 text"},
 		"an upload the server kept for want of its conversation": {func(in *SegmentDiagnosisInput) {
+			in.Server.Sessions[0].Records = 4
 			in.Kept[0].Log = append(in.Kept[0].Log, SessionUploadLogEntry{At: "2031-01-02T03:59:10Z", Report: SegmentPushKept, Reason: "the server keeps the earlier report",
 				Content: SegmentContentNotUploaded, ContentReason: ".cxtsecrets could not be read, so nothing is uploaded until it can: permission denied"})
-		}, "conversation-not-uploaded", true, "cxt segments push claude session-1", "could not upload its conversation, so the server keeps its earlier report and conversation, without what was recorded since: .cxtsecrets could not be read"},
+		}, "conversation-not-uploaded", true, "cxt segments push claude session-1", "could not upload its conversation, so the server keeps the report and conversation it had, and nothing recorded since then is uploaded: .cxtsecrets could not be read"},
 		"a session left only in its copy": {func(in *SegmentDiagnosisInput) {
 			in.Kept = append(in.Kept, SessionUploadListing{Provider: ProviderCodex, SessionID: "thread-9", ReportKept: true})
 		}, "only-in-copy", true, "cxt segments resend codex thread-9", "only the copy under .cxt/sessions is left"},
@@ -551,6 +552,7 @@ func TestDiagnosisSaysWhyAConversationWasNotUploaded(t *testing.T) {
 	}
 	// A line about something else than the report says nothing of it.
 	in = diagnosisHealthy()
+	in.Server.Sessions[0].Records = 3
 	in.Kept[0].Log = append(in.Kept[0].Log, kept, SessionUploadLogEntry{At: "2031-01-02T03:59:20Z", Summaries: 1})
 	if codes := diagnosisCodes(DiagnoseSegments(in)); len(codes) != 1 || codes[0] != "conversation-not-uploaded" {
 		t.Fatalf("after a line of summaries: %v", codes)
@@ -596,5 +598,61 @@ func TestDiagnosisGivesTheServerTimeToReadAPush(t *testing.T) {
 	diagnosis = DiagnoseSegments(in)
 	if codes := diagnosisCodes(diagnosis); len(codes) != 1 || codes[0] != "push-not-seen" || diagnosis.Problems != 1 {
 		t.Fatalf("later: %v, %d problems", codes, diagnosis.Problems)
+	}
+}
+
+// A session removed from the server is not uploaded, so the conversation its
+// last upload could not send is nothing to put right: the doctor says it was
+// removed, whether the server says so or, when the server is not read, the
+// log of this computer. Once it is allowed again, the conversation counts.
+func TestDiagnosisLeavesOutTheConversationOfARemovedSession(t *testing.T) {
+	without := SessionUploadLogEntry{At: "2031-01-02T03:59:10Z", Report: SegmentPushStored, ServerHash: "sha256:server",
+		Content: SegmentContentNotUploaded, ContentReason: ".cxtsecrets is not UTF-8 text, so nothing is uploaded until it is saved as UTF-8"}
+	codes := func(diagnosis SegmentDiagnosis) map[string]bool {
+		found := map[string]bool{}
+		for _, finding := range diagnosis.Findings {
+			found[finding.Code] = true
+		}
+		return found
+	}
+
+	in := diagnosisHealthy()
+	in.Kept[0].Log = append(in.Kept[0].Log, without, SessionUploadLogEntry{At: "2031-01-02T03:59:20Z", Action: SessionActionRemoved})
+	in.Server.Sessions = nil
+	in.Server.Removed = []AnchoredSessionRemoval{{Provider: ProviderClaude, SessionID: "session-1", RemovedAt: "2031-01-02T03:59:20Z", ByYou: true}}
+	found := codes(DiagnoseSegments(in))
+	if found["conversation-not-uploaded"] || !found["removed"] {
+		t.Fatalf("removed on the server: findings %v, want removed and no conversation-not-uploaded", found)
+	}
+
+	in.Server, in.ServerError = nil, "server answered 503"
+	in.Kept[0].Log = append(in.Kept[0].Log, SessionUploadLogEntry{At: "2031-01-02T03:59:30Z", Action: SessionActionNotSent, Reason: "you removed it"})
+	if found := codes(DiagnoseSegments(in)); found["conversation-not-uploaded"] {
+		t.Fatalf("removed by the log, server not read: findings %v, want no conversation-not-uploaded", found)
+	}
+
+	in.Kept[0].Log = append(in.Kept[0].Log, SessionUploadLogEntry{At: "2031-01-02T03:59:40Z", Action: SessionActionAllowedAgain})
+	if found := codes(DiagnoseSegments(in)); !found["conversation-not-uploaded"] {
+		t.Fatalf("allowed again: findings %v, want conversation-not-uploaded", found)
+	}
+}
+
+func TestDiagnosisLeavesOutAKeptUploadThatLackedNothing(t *testing.T) {
+	in := diagnosisHealthy()
+	in.Kept[0].Log = append(in.Kept[0].Log, SessionUploadLogEntry{At: "2031-01-02T03:59:10Z", Report: SegmentPushKept, Reason: "the server keeps the earlier report",
+		Content: SegmentContentNotUploaded, ContentReason: ".cxtsecrets is not UTF-8 text, so nothing is uploaded until it is saved as UTF-8"})
+	for _, finding := range DiagnoseSegments(in).Findings {
+		if finding.Code == "conversation-not-uploaded" || finding.Code == "server-behind" {
+			t.Fatalf("the server holds every record: finding %s %q, want none", finding.Code, finding.What)
+		}
+	}
+
+	in.Server, in.ServerError = nil, "server answered 503"
+	found := false
+	for _, finding := range DiagnoseSegments(in).Findings {
+		found = found || finding.Code == "conversation-not-uploaded"
+	}
+	if !found {
+		t.Fatal("server not read: want conversation-not-uploaded, for nothing says the server holds every record")
 	}
 }

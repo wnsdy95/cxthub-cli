@@ -312,13 +312,51 @@ func DiagnoseSegments(in SegmentDiagnosisInput) SegmentDiagnosis {
 		}
 	}
 
+	// The sessions removed from the server: the server's word where it was
+	// read, else this computer's log. A removed session is not uploaded, so
+	// what its last upload lacked is not something to put right; the
+	// removal is said below.
+	removed := map[SessionUploadKey]AnchoredSessionRemoval{}
+	if in.Server != nil {
+		for _, removal := range in.Server.Removed {
+			removed[keyOf(removal.Provider, removal.SessionID)] = removal
+		}
+	}
+	removedHere := func(key SessionUploadKey) bool {
+		if in.Server != nil {
+			_, gone := removed[key]
+			return gone
+		}
+		return RemovedSinceLastReport(kept[key].Log)
+	}
+
 	// 5b. The conversations the last uploads from this computer could not
 	// send. The log here says why; the server only holds less than it could.
 	out.Checked = append(out.Checked, "conversations")
+	// An upload the server kept as it was leaves the server what it had.
+	// Where that is every record this computer has of the session, nothing
+	// is missing there until something new is recorded.
+	caughtUp := func(key SessionUploadKey) bool {
+		if in.Server == nil {
+			return false
+		}
+		for _, listed := range in.Server.Sessions {
+			if !listed.Shared && keyOf(listed.Provider, listed.SessionID) == key {
+				return listed.Records >= local[key].Records
+			}
+		}
+		return false
+	}
 	withoutConversation := map[SessionUploadKey]bool{}
 	var lacking []SessionUploadKey
 	for key := range local {
-		if _, ok := LastWithoutConversation(kept[key].Log); ok {
+		if removedHere(key) {
+			continue
+		}
+		if line, ok := LastWithoutConversation(kept[key].Log); ok {
+			if line.Report == SegmentPushKept && caughtUp(key) {
+				continue
+			}
 			withoutConversation[key] = true
 			lacking = append(lacking, key)
 		}
@@ -334,7 +372,7 @@ func DiagnoseSegments(in SegmentDiagnosisInput) SegmentDiagnosis {
 			line, _ := LastWithoutConversation(kept[key].Log)
 			what := fmt.Sprintf("the last upload of %s from this computer went up without its conversation: %s", name(key), line.ContentReason)
 			if line.Report == SegmentPushKept {
-				what = fmt.Sprintf("the last upload of %s from this computer could not upload its conversation, so the server keeps its earlier report and conversation, without what was recorded since: %s", name(key), line.ContentReason)
+				what = fmt.Sprintf("the last upload of %s from this computer could not upload its conversation, so the server keeps the report and conversation it had, and nothing recorded since then is uploaded: %s", name(key), line.ContentReason)
 			}
 			add(SegmentFinding{Code: "conversation-not-uploaded", Problem: true, Session: ptrKey(key), What: what,
 				Why: conversationWhy, Fix: "cxt segments push " + name(key)})
@@ -383,10 +421,6 @@ func DiagnoseSegments(in SegmentDiagnosisInput) SegmentDiagnosis {
 		if !session.Shared {
 			listed[keyOf(session.Provider, session.SessionID)] = session
 		}
-	}
-	removed := map[SessionUploadKey]AnchoredSessionRemoval{}
-	for _, removal := range in.Server.Removed {
-		removed[keyOf(removal.Provider, removal.SessionID)] = removal
 	}
 	keys := make([]SessionUploadKey, 0, len(local))
 	for key := range local {

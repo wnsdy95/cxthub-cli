@@ -1715,7 +1715,7 @@
     },
     "internal/app/segment_care.go": {
       "mode": "100644",
-      "sha256": "5fcf84237c1631d96dfc276672424011731930d0a4556f6633197c882b4cc035"
+      "sha256": "8553dfa1a40a93c9cf034032d0c3ff30178c227716de31ed4f71acf993343f34"
     },
     "internal/app/segment_collect_test.go": {
       "mode": "100644",
@@ -1775,7 +1775,7 @@
     },
     "internal/app/segment_upload.go": {
       "mode": "100644",
-      "sha256": "4334d2ec4f83ea9d32a4cba5a4ec1fcd0ed193ac26d2aa1ecc4c4949dffafe94"
+      "sha256": "e0b91d21ba6b671d3442bd77270cbad8338ebaad4f076c7ed959fc04a151f413"
     },
     "internal/app/segment_upload_pipeline_test.go": {
       "mode": "100644",
@@ -2091,11 +2091,11 @@
     },
     "internal/domain/segment_diagnosis.go": {
       "mode": "100644",
-      "sha256": "ae20443b88185719201f1fed6f0539f2eb54ca4bc2437ffcf0bf0b8c8188d17b"
+      "sha256": "45587b7e6bb2b39619e5411214c4d6eb411bce1ce08b117025134821b9891f31"
     },
     "internal/domain/segment_diagnosis_test.go": {
       "mode": "100644",
-      "sha256": "d8b48e45820ad9ca9e84130218f8868a399180c37657d323153274d3e6461b04"
+      "sha256": "7e3281bb2e43d9664f7d0b18fbe88e8cae1f980463d2e41500efb9a10d9fa41b"
     },
     "internal/domain/self_update.go": {
       "mode": "100644",
@@ -2143,7 +2143,7 @@
     },
     "internal/domain/session_upload_record.go": {
       "mode": "100644",
-      "sha256": "252742ce4a1e26dfd482b1b269672c224a59867453fd661b059a2d9bae2697e0"
+      "sha256": "c7635f633c91929ef22e2892060b1860040c17babc0514699b48957c22b35a1d"
     },
     "internal/domain/session_usage.go": {
       "mode": "100644",
@@ -2326,8 +2326,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "28f43c16e19d2986ff17c32df22a0f9e143710a3",
+  "source_commit": "5796ef2b4c863a9cce165d7ee2cb99bc4a877c70",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "8412230d1791458524bf9b4c728f94dc3a3170e8",
+  "source_tree": "951127f3d9ec405dacf423df468f7ee2d4cb537e",
   "version": 1
 }
