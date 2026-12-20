@@ -167,7 +167,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "693dba9b738d2b8f3ec083abb3c0e43ddce06965c8f297b43dd0c70311bcf7f2"
+      "sha256": "57c74dc2dc34193d2fcfa45f4806ed59d23bf2285b7644bd050df836aaabcd20"
     },
     "go.mod": {
       "mode": "100644",
@@ -611,11 +611,11 @@
     },
     "internal/adapters/codec/codex_items.go": {
       "mode": "100644",
-      "sha256": "ad1d04086eea9c4983c0a5605634b26ae82fcf6983923591d73feb263945aeaa"
+      "sha256": "d438827080fd30389643efb5b362140870097d621cee7bfb75ecc126b112f6a9"
     },
     "internal/adapters/codec/codex_items_test.go": {
       "mode": "100644",
-      "sha256": "8a25ee3cf5e54670b89a29be76193676e6e56f788b2387f9841d16fca442625c"
+      "sha256": "adf65b66e49253d166f4467f40643966ced690629934f6a409cf58cae96eff2e"
     },
     "internal/adapters/codec/doc.go": {
       "mode": "100644",
@@ -1599,7 +1599,7 @@
     },
     "internal/adapters/sessionrecords/codex_content_test.go": {
       "mode": "100644",
-      "sha256": "8f421236f56c55106b50cfa084749f8e7c5ed5dbaf8ad334cd12546850159b9d"
+      "sha256": "8773d80e239f563cecb660c5d0233a10aa4f0eb37ceba0ac236eed32bb1394e0"
     },
     "internal/adapters/sessionrecords/codex_incremental.go": {
       "mode": "100644",
@@ -1627,7 +1627,7 @@
     },
     "internal/adapters/sessionrecords/content_version.go": {
       "mode": "100644",
-      "sha256": "77800d091836e010279f9d8db6411f17a0041096f6559104574c8a63d4d1130a"
+      "sha256": "bd344b56378c01d334cd8cfccdf12e971293d573173f9eafc55916c09d0c63ae"
     },
     "internal/adapters/sessionrecords/linked_worktree_test.go": {
       "mode": "100644",
@@ -2354,8 +2354,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "db1587387401de903c14b4cd2586072b0a0daf7d",
+  "source_commit": "bed45b2685bacacfe9e4f3a9892774d9bda44fb7",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "4f6f25ee21d0e5b8204b724e0ab8d8553456b7e8",
+  "source_tree": "7a1566460236e61890f8f1348f0c103cea94a70d",
   "version": 1
 }
