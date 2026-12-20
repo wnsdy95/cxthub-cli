@@ -167,7 +167,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "8a0b7115f8d6866fc68c720a3f7cb8b49a5322dbd6e26b41f0350db941421f34"
+      "sha256": "79100563864d431590a526e0e9b25ec4735d39c282f65609de95eaf31d9437f8"
     },
     "go.mod": {
       "mode": "100644",
@@ -587,7 +587,7 @@
     },
     "internal/adapters/codec/claude_codec.go": {
       "mode": "100644",
-      "sha256": "bc382a590cf87a19503b51043541a0860be156b5d8fb52e43b119dd454e60d58"
+      "sha256": "3362937e1c09ca92d1fb0eea2dab156de1b0611fd011b4838a3aca5fdb5071af"
     },
     "internal/adapters/codec/claude_counted_test.go": {
       "mode": "100644",
@@ -596,6 +596,14 @@
     "internal/adapters/codec/claude_marks_test.go": {
       "mode": "100644",
       "sha256": "52d230eb8d6fa8aea9cc17bdca5651d3bec232788854137f86a2551f129c0722"
+    },
+    "internal/adapters/codec/claude_started.go": {
+      "mode": "100644",
+      "sha256": "1ea08440d8ada6ae0f54ff995284f0443083289366e0a640a2a378a3c3ab3992"
+    },
+    "internal/adapters/codec/claude_started_test.go": {
+      "mode": "100644",
+      "sha256": "739f09b8d9c8f4bb196410d24455a96bfd10c51d6c34752da703182bfc259d53"
     },
     "internal/adapters/codec/claude_tool_result_test.go": {
       "mode": "100644",
@@ -1627,7 +1635,7 @@
     },
     "internal/adapters/sessionrecords/content_version.go": {
       "mode": "100644",
-      "sha256": "bd344b56378c01d334cd8cfccdf12e971293d573173f9eafc55916c09d0c63ae"
+      "sha256": "1da6f2cf4cade86660a12011a1fd5ba0b685ef9cdf6c25325c1731166e66eabd"
     },
     "internal/adapters/sessionrecords/linked_worktree_test.go": {
       "mode": "100644",
@@ -2354,8 +2362,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "e3dc46207dbd94b2c81490da30cc40f4d776036b",
+  "source_commit": "e31d55a908a257ab8b4bd78c5ce815fcd6182624",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "ed060c92effe7c5854dc7c47182fc9dd039c2cf9",
+  "source_tree": "1fc79cf8332900abe31397b7ddd3c467bb8e1ad5",
   "version": 1
 }
