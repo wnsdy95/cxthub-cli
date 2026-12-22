@@ -35,7 +35,7 @@
     },
     "THIRD_PARTY_NOTICES.md": {
       "mode": "100644",
-      "sha256": "3fc09f07ed964d2e8acd3a1fd820db8ff9c21bfaff9331a4d771ad2b84c8fc78"
+      "sha256": "b1ece3b6495c426ece068a804cfdb627dad550a4eb61e8f1fa87769abc472822"
     },
     "TRADEMARKS.md": {
       "mode": "100644",
@@ -2362,8 +2362,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "6507003ec8646d38df05b0a6b3134b5b44b75537",
+  "source_commit": "3bacbdb11317ccac9b1ed786f3f25ebfe9722cf7",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "745cf32ee113212dd313cdfc3c7ed03d1ced8579",
+  "source_tree": "66e5c4e1078d432ed1b0af5c24be3bcc2b77ffc5",
   "version": 1
 }
