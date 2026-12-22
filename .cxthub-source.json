@@ -2195,7 +2195,7 @@
     },
     "internal/domain/monorepo_parity_test.go": {
       "mode": "100644",
-      "sha256": "f27edd93efa5a35d16c1d91d645147dde22d5c4987d5ee7fbe8a026cc7a34e1f"
+      "sha256": "06a8b8081849c8f84fdc14d0dd374b8cb334c9b6e9bf43515f65b4c0110f250a"
     },
     "internal/domain/recorded_push.go": {
       "mode": "100644",
@@ -2337,6 +2337,14 @@
       "mode": "100644",
       "sha256": "592ecf61700c14629fa86771615d0051a44d1397a05b5ab055c7dd859ddb3629"
     },
+    "internal/domain/shared_rule_vectors_side_test.go": {
+      "mode": "100644",
+      "sha256": "99dc836eff8a2647827452df8f2b047d21959432037ade00a20bb717850d4685"
+    },
+    "internal/domain/shared_rule_vectors_test.go": {
+      "mode": "100644",
+      "sha256": "2e39420efcc25aafd26a6189500b5d7cb21c9077f66f1462a8d8519a36d0c5fe"
+    },
     "internal/domain/stored_records.go": {
       "mode": "100644",
       "sha256": "1722421df7c8ff897a1e4db36f16811bf532540a8d8a08c1e0686acb8cfb9abd"
@@ -2368,6 +2376,10 @@
     "internal/domain/testdata/release-statement-v1.golden": {
       "mode": "100644",
       "sha256": "59eed3ef9f275799aa7e806c54439eaaefdc7727adb5017a0a651654a76ba14f"
+    },
+    "internal/domain/testdata/shared_rule_vectors.json": {
+      "mode": "100644",
+      "sha256": "dbe5b67175f607a558be8c446132ab70afddc6ce2a2b9e30e1aedd29261dd971"
     },
     "internal/domain/testdata/v0.3.2/cxt-release.txt": {
       "mode": "100644",
@@ -2522,8 +2534,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "b4fa8a1f4dba89f9299575515c8e302eb77c282b",
+  "source_commit": "df155d5b772fd61cbb23f8e570cef9a120d71fbb",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "742b258027e96fbc9bc789abe3bf1ac2ec1e2426",
+  "source_tree": "9c0129176c0a8bd4f507aca20f9e3b815c58202d",
   "version": 1
 }
