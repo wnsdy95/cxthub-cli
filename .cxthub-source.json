@@ -2522,8 +2522,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "a96db226b812ed46af9c895e9ac4989aa7a63944",
+  "source_commit": "3c2440a936a4988bbe6c9343d4d08ee1a2a525b4",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "8d5a6637897b101278366d1ed102c9a2725d3a63",
+  "source_tree": "9bef05fdb3d154745adea8577ffc14bdd75375cc",
   "version": 1
 }
