@@ -607,7 +607,7 @@
     },
     "internal/adapters/capture/suspected_store.go": {
       "mode": "100644",
-      "sha256": "a90dfe6b691f1f97ab0454cc6f410c34e0dfe48c78f5a98e104777dddce23fd1"
+      "sha256": "4b42d82a25fd93edf3793027aa4c29c3434f1c972e973d146b06272087d4f2b0"
     },
     "internal/adapters/capture/suspected_test.go": {
       "mode": "100644",
@@ -939,11 +939,11 @@
     },
     "internal/adapters/gitctx/branch_summary_given.go": {
       "mode": "100644",
-      "sha256": "4e4f0c0f62c099d5b6b60b536259ef34d3ed5c53d26a657b0a2918424a97cef8"
+      "sha256": "6be1d998d2d066189916b94a5c88e78756bc3590f11611f933a32175feeda398"
     },
     "internal/adapters/gitctx/collector_state.go": {
       "mode": "100644",
-      "sha256": "c4294b116c021fd412ad29437078d42a0b568b464ad07fbff3677ca4cd26000a"
+      "sha256": "e805cfaff71ec6eda2fb484a60992c56ba3529e4cd8a4f81bd15dec77b4b4b63"
     },
     "internal/adapters/gitctx/collector_state_test.go": {
       "mode": "100644",
@@ -1005,6 +1005,10 @@
       "mode": "100644",
       "sha256": "4cf27ae3ba0f3d2b98c6953beb01d206757c32500147205e9c267923286e3e5f"
     },
+    "internal/adapters/gitctx/private_files_test.go": {
+      "mode": "100644",
+      "sha256": "a49a544ef5328ba10acf749e0479491f48ae6b7b75a3032ab07498d79fea9ccb"
+    },
     "internal/adapters/gitctx/recently_on_origin.go": {
       "mode": "100644",
       "sha256": "a684306952de51c8b3a383b82cc66b7a8614e902136072b23087c6a10cdb53d2"
@@ -1035,7 +1039,7 @@
     },
     "internal/adapters/gitctx/session_lock.go": {
       "mode": "100644",
-      "sha256": "0e75438c61a39483889e337dcf05b041e6932863fd154a2f57b7128cd551b5db"
+      "sha256": "eaad8ea78bb255ddbc23ce4ed76a3d8fafc2aa64a6e631a8a0745af662ccc35e"
     },
     "internal/adapters/gitctx/session_lock_rename_test.go": {
       "mode": "100644",
@@ -1332,6 +1336,14 @@
     "internal/adapters/platform/owner_windows_test.go": {
       "mode": "100644",
       "sha256": "74968ab1ebce161bcedaf42ae8057d36b77113e73899da078753dc80c48ae02e"
+    },
+    "internal/adapters/platform/private_file.go": {
+      "mode": "100644",
+      "sha256": "163fd8b96e3c883435f0ca69b333023d3d608f9427e992b9d9b5c893328b3727"
+    },
+    "internal/adapters/platform/private_file_test.go": {
+      "mode": "100644",
+      "sha256": "eaa7d04e96a82ecc1dc963901c1e6faf577d8257eb0f2a559b0b10906f1a14aa"
     },
     "internal/adapters/platform/process.go": {
       "mode": "100644",
@@ -2558,8 +2570,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "c06312f72860c2a1fc5def2630179a89f2c96236",
+  "source_commit": "dff40844344906ea03419a07c3edbdbb35ed0d6d",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "676504c9b6217740ef4abbe5d282b9b1240818f5",
+  "source_tree": "2d85f1b7fd41480e5ffd4fe9fecd4cff78ec381b",
   "version": 1
 }
