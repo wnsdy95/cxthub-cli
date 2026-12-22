@@ -2415,7 +2415,7 @@
     },
     "internal/domain/testdata/shared_rule_vectors.json": {
       "mode": "100644",
-      "sha256": "dbe5b67175f607a558be8c446132ab70afddc6ce2a2b9e30e1aedd29261dd971"
+      "sha256": "9a8e6281bdec27d32f5747f0cb374762915a57d1f61dff3a0187dbe1d2f47472"
     },
     "internal/domain/testdata/v0.3.2/cxt-release.txt": {
       "mode": "100644",
@@ -2570,8 +2570,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "dff40844344906ea03419a07c3edbdbb35ed0d6d",
+  "source_commit": "6ee2b5cdcfdbdf12a6fcc6b44b6bfe8a47a661e0",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "2d85f1b7fd41480e5ffd4fe9fecd4cff78ec381b",
+  "source_tree": "4c67f7900e05e4a400cfdcb43fc87ac94538287e",
   "version": 1
 }
