@@ -27,7 +27,7 @@
     },
     "README.md": {
       "mode": "100644",
-      "sha256": "05b0048674f29398c5920215754540b71ea45ee1457d78e79c71de264020123f"
+      "sha256": "5306ee07576a909388ab29dc585d8466c31a36c70cb1ace8886ac362e4fe82be"
     },
     "SECURITY.md": {
       "mode": "100644",
@@ -71,7 +71,7 @@
     },
     "cmd/cxt/doc.go": {
       "mode": "100644",
-      "sha256": "2c112c1669ccc505f423a66cadff6a4d91fdc6887ea8d49d486cbab47ba95fba"
+      "sha256": "8954473a6b248f9aeb46d0cd6768de4623f1b3bfc2c751a2d11dcd912b3caaf1"
     },
     "cmd/cxt/doc_test.go": {
       "mode": "100644",
@@ -117,6 +117,10 @@
       "mode": "100644",
       "sha256": "00a1296b88f30b6f58615606c972c3d6b51034d5ab9428f94c26ec26bfc60fcb"
     },
+    "cmd/cxt/secrets_add_test.go": {
+      "mode": "100644",
+      "sha256": "fbc208b3d4b208c427005c851d2c6f6418dbe16d39fae72cc31de52fe007adca"
+    },
     "cmd/cxt/segment_epoch_test.go": {
       "mode": "100644",
       "sha256": "56ea7c031d08c18052fd3eb128dcc272bd6da8c2e4b1707d5a77cc40e9ba7201"
@@ -155,7 +159,7 @@
     },
     "cmd/cxt/suspected_answers_test.go": {
       "mode": "100644",
-      "sha256": "d4f30a530776789fefc12f7f53342fa193c0ef6c6c608d96435af301d21743eb"
+      "sha256": "c782799cb3a4b849c76e0fd958d09dda1d48238af05cc76f1010e62ec051e82d"
     },
     "cmd/cxt/suspected_measure_test.go": {
       "mode": "100644",
@@ -187,7 +191,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "409d6e8e49d9ab25139644ca02109bffa67ae9e543e38211680d4a99bcb6de41"
+      "sha256": "972f7406de5176e0e0a5de9baa91faae807ced53b5415978d3eeae632f707bd9"
     },
     "go.mod": {
       "mode": "100644",
@@ -539,7 +543,7 @@
     },
     "internal/adapters/capture/cxtsecrets.go": {
       "mode": "100644",
-      "sha256": "5d5977b50be677173daf7093131e6267eb3c456ec137f58ce720dd2df70df6dd"
+      "sha256": "f39be85a530f1d4949bf3fa5321f4abdfb4ae939ab069d4defae16ef0f77d84d"
     },
     "internal/adapters/capture/cxtsecrets_encoding_test.go": {
       "mode": "100644",
@@ -707,7 +711,7 @@
     },
     "internal/adapters/delivery/cli/args.go": {
       "mode": "100644",
-      "sha256": "333ae1a517c542458a6cd7e87676870b85168c10ff708377ea2b8aeafe1e5b1f"
+      "sha256": "c83d63f3778b27d9be4f03fdb93c83a1c4bf2973d2178307eb9fbeb594205fec"
     },
     "internal/adapters/delivery/cli/capture_push_test.go": {
       "mode": "100644",
@@ -735,7 +739,7 @@
     },
     "internal/adapters/delivery/cli/commands.go": {
       "mode": "100644",
-      "sha256": "c7ef17bc90259ae64f8e37acc3a78279a0bf33505a0669a7e8f7744f374a8c98"
+      "sha256": "d82198e3d2f0406a6028cf75db82d9c9c252e356fe9c5dd871a4da116eb67f56"
     },
     "internal/adapters/delivery/cli/commands_test.go": {
       "mode": "100644",
@@ -807,15 +811,23 @@
     },
     "internal/adapters/delivery/cli/root.go": {
       "mode": "100644",
-      "sha256": "b01116317d0e497499a383548a5c42a3a2fe71f7db657e7359169e53e814e857"
+      "sha256": "ec2dbd07e278023779f5316cbc3672b5016f4e977ba066f2f89aa88827517c39"
     },
     "internal/adapters/delivery/cli/root_help_test.go": {
       "mode": "100644",
       "sha256": "9e5a1f3a0cc7ad1a2bed2d996774b55350e1f3214b5b24209e3245f758fe1e58"
     },
+    "internal/adapters/delivery/cli/secrets_add.go": {
+      "mode": "100644",
+      "sha256": "01183190e30e2a381818df1bf14f54c937f0713fb80fbc4eafa15b3d098cdada"
+    },
+    "internal/adapters/delivery/cli/secrets_add_test.go": {
+      "mode": "100644",
+      "sha256": "037bc5776ca44c6257ec7709b4afbdb4e9ce20a4abf1ac72b81c7277feedff27"
+    },
     "internal/adapters/delivery/cli/secrets_command.go": {
       "mode": "100644",
-      "sha256": "63a38e8a424795662e99ab34215415c6063f2c400e5a4fe1727d62e14c0e3d12"
+      "sha256": "ac2766e6f190c5ee27fddb7848d678c9375f0ce46fe7f57ff6be7b63dc718eaa"
     },
     "internal/adapters/delivery/cli/secrets_cred.go": {
       "mode": "100644",
@@ -823,7 +835,7 @@
     },
     "internal/adapters/delivery/cli/secrets_sync.go": {
       "mode": "100644",
-      "sha256": "45d600a95c58d67d834134f1195e94884569bad18fec2233cbd32fc2fcc7ca84"
+      "sha256": "6607151aa6f0a4ae69e27c8c2aa8be4a7ca8246a64eacf135feeffda691d4732"
     },
     "internal/adapters/delivery/cli/secrets_sync_test.go": {
       "mode": "100644",
@@ -895,7 +907,7 @@
     },
     "internal/adapters/delivery/cli/suspected_questions.go": {
       "mode": "100644",
-      "sha256": "6464b10884137f5cf39691a9138eed43a3d26e96e8817f99745671f661ad257d"
+      "sha256": "bf8bbd7be4ef9a7e7810e32b6d39b9e56296f5bf098a34618e8d125fc2a8fc3d"
     },
     "internal/adapters/delivery/cli/suspected_questions_test.go": {
       "mode": "100644",
@@ -1827,7 +1839,7 @@
     },
     "internal/adapters/sessionrecords/suspected_answers_test.go": {
       "mode": "100644",
-      "sha256": "8de5ab3ac70d88e99e3a323f86a148b0ab16436db2c7278167a6d91ee897e5f9"
+      "sha256": "32c0603b7a398a9f715f0a445b49f4d8a31cc7ff9001d375232a5052bda3591b"
     },
     "internal/adapters/sessionrecords/suspected_read_test.go": {
       "mode": "100644",
@@ -2039,7 +2051,7 @@
     },
     "internal/app/suspected_questions.go": {
       "mode": "100644",
-      "sha256": "42bfb8e1ad04985e08ffdd48c48781b612f886a2fe839bb4d8b97dc37dbc931f"
+      "sha256": "677b4968492b0a5dec897e7544c6d00bf6002c3760a3577a471b3fae02a99762"
     },
     "internal/app/sync_repo.go": {
       "mode": "100644",
@@ -2407,7 +2419,7 @@
     },
     "internal/domain/suspected_answers.go": {
       "mode": "100644",
-      "sha256": "c2bd6e58341f779d66b61017d39efff9a24a1fab98626d9c4f159a8aa19699e1"
+      "sha256": "5d9646afb4dacb80835ca4c7187ec88b4e6cd6b54b7335ae5fef0947fe3bf4a7"
     },
     "internal/domain/suspected_answers_test.go": {
       "mode": "100644",
@@ -2415,7 +2427,7 @@
     },
     "internal/domain/suspected_asked.go": {
       "mode": "100644",
-      "sha256": "bfc9b834cd99f39df3a84e0d808cb6f7804941df7f489a4733ac048b1441c111"
+      "sha256": "e8f956ebc639c921e8b4f0ed9e84879b28f43ffde0c6dfcdea8a8839e4ad64f4"
     },
     "internal/domain/suspected_count.go": {
       "mode": "100644",
@@ -2423,7 +2435,7 @@
     },
     "internal/domain/suspected_questions.go": {
       "mode": "100644",
-      "sha256": "f9527b05dfc938758e85e3d4c2c48f6300d2cb23c8256aacaa9bc638d79683ef"
+      "sha256": "2d0460ef1db8d9e3f7baf1028c260c47b8936c42108352132c11d72f0623a155"
     },
     "internal/domain/testdata/doc_finalization_vectors.json": {
       "mode": "100644",
@@ -2594,8 +2606,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "b76618a2ecbef6b8fce6e21b0d02791491fb2b2e",
+  "source_commit": "e42b58e4d3e9393a1aa70899b1ac7b9557db1fd8",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "4abd16de08a528791ece20874bc069694efc54ff",
+  "source_tree": "558e55fdf38a57854b1ebe80f36326781a2a5b91",
   "version": 1
 }
