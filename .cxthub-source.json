@@ -89,6 +89,10 @@
       "mode": "100644",
       "sha256": "551f47d6e7bbd45b16c8f7c36f730fb5b3ec3a322ff5914eb6bbc606d6c0b122"
     },
+    "cmd/cxt/fork_upload_test.go": {
+      "mode": "100644",
+      "sha256": "8ba2b3837ee8e86ab3692dea75f239fe3479989f0b55a42b112586bd6bb162ef"
+    },
     "cmd/cxt/hook_entry_test.go": {
       "mode": "100644",
       "sha256": "65657be54959614da6dd7e289348fa68852a693239448c6c1bd57d4ac178a970"
@@ -147,7 +151,7 @@
     },
     "cmd/cxt/segments_test.go": {
       "mode": "100644",
-      "sha256": "707597d382b8c9a6e450a1dfe3816a8dcf3170e0b67a8ffaf1e43d21276f5788"
+      "sha256": "5192ec925e0eb9375c7e45cb75ab0083080435fd317c7a91b465346defe49a86"
     },
     "cmd/cxt/segments_upload_measure_test.go": {
       "mode": "100644",
@@ -207,7 +211,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "df86e7b635a1923335b20ffda0e309a73424b05f9223a0c5fb490ae49dd680c4"
+      "sha256": "9d8e958b2d856b42e9d20af80ac3b0af1f9d9a2d63e06bfec25776ab37692900"
     },
     "go.mod": {
       "mode": "100644",
@@ -699,11 +703,11 @@
     },
     "internal/adapters/codec/codec_test.go": {
       "mode": "100644",
-      "sha256": "6b484548b3790e2a0199a22f4c317521cc10bc4a28810d392d664d4efc305091"
+      "sha256": "a2ad14d9e2555966acd412e5fd169ed0de2b2a1d0ac46c9db7346672df5dd516"
     },
     "internal/adapters/codec/codex_codec.go": {
       "mode": "100644",
-      "sha256": "171a8030ba16d7ee18eef38a7d049c2ea2f3fbd38e43c24f5987671eff203df5"
+      "sha256": "1051d96e7cd39074c54a7a72b76925e644635859e4a8bab904d0f1d0602a8b97"
     },
     "internal/adapters/codec/codex_items.go": {
       "mode": "100644",
@@ -1695,7 +1699,15 @@
     },
     "internal/adapters/session/codex_materializer.go": {
       "mode": "100644",
-      "sha256": "e63c4acb0e580bebad1da79cce0143512826589480d6ccf983cfdefdff1b8c0e"
+      "sha256": "5bbc2604811da4e8e9d8b9c0bb89c223e6931316debaf4859264887329aa6cfd"
+    },
+    "internal/adapters/session/codex_paged.go": {
+      "mode": "100644",
+      "sha256": "066a3b35ea0ed2c89de0e97fca1ddcc5300c1217200460c5931d95565dd7d654"
+    },
+    "internal/adapters/session/codex_paged_test.go": {
+      "mode": "100644",
+      "sha256": "6669f2b8292eec47618a908e91e815ef545438ccd7378eea082d3ba8853152a6"
     },
     "internal/adapters/session/doc.go": {
       "mode": "100644",
@@ -1795,11 +1807,11 @@
     },
     "internal/adapters/sessionrecords/codex.go": {
       "mode": "100644",
-      "sha256": "e7e36a4c6b46311ad5c40f493611477c0459bc6396fa46c5cf0fc1c05d19384a"
+      "sha256": "16c2d45bba0f7b701d3945125084bb7dd43b79925c6a20ac00595925f25f9e03"
     },
     "internal/adapters/sessionrecords/codex_content.go": {
       "mode": "100644",
-      "sha256": "cc07b788c19a663c79a3851b4f198ffee6d2bded28cc1a3843518d8cc5917e69"
+      "sha256": "5f83eab20928f15ac439eb553f0030311d11a2e599d6aa63f6fedfb7abba20b0"
     },
     "internal/adapters/sessionrecords/codex_content_test.go": {
       "mode": "100644",
@@ -1832,6 +1844,14 @@
     "internal/adapters/sessionrecords/codex_ranges_test.go": {
       "mode": "100644",
       "sha256": "9a743f421217940dade13386f5e91a051c5d9b700267601201332fabd5d9d04b"
+    },
+    "internal/adapters/sessionrecords/codex_rollout.go": {
+      "mode": "100644",
+      "sha256": "b0613f842af6fa6f41ecd4cdf9be8687842f0abc63504f3bc25e3b0808ebfe27"
+    },
+    "internal/adapters/sessionrecords/codex_rollout_test.go": {
+      "mode": "100644",
+      "sha256": "c9e07caef10b5e961e6c56153a4d854418d40186ab9e42059aa04e8678f8a26c"
     },
     "internal/adapters/sessionrecords/codex_test.go": {
       "mode": "100644",
@@ -2271,7 +2291,7 @@
     },
     "internal/domain/harness_text.go": {
       "mode": "100644",
-      "sha256": "81f22d28e9af1838e48676e51e69a2d2a48b423e5b7bdc06f5fa3d43b473741f"
+      "sha256": "d96b12452c5aaa542b4fd5b97a31dc9a8f6c781c39fc6064de8ecbd30b18f022"
     },
     "internal/domain/harness_text_test.go": {
       "mode": "100644",
@@ -2650,8 +2670,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "dfa270ffcbee71c8c77ed34c203c6fe5ad401112",
+  "source_commit": "411a4034213064fa2441fff253d09bcc91dbd2c3",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "8bfa4d357831038e8b241f7d316d3fd80fb64b83",
+  "source_tree": "31c8f939bdac8448c1123c29bf8b1d646d7577a0",
   "version": 1
 }
