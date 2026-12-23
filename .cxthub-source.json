@@ -195,7 +195,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "b20ba673f7c0689ad68e7a79da53236781e8c5db239deefea99be5375db47be2"
+      "sha256": "d1e8c7eb18b5554d4bd6087577b1e30645e9c6db0f249177293d54825bfc314f"
     },
     "go.mod": {
       "mode": "100644",
@@ -2626,8 +2626,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "f45eec0c0ec1638166a228fea205738cc279277e",
+  "source_commit": "651ca7056c9166a2339bfd77cd234f663e65387e",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "fe8d8fa92813b0f9da845d2dfdac378d5ff14532",
+  "source_tree": "97a710c4d1db0e800ddbe6ecf178685bc5c74896",
   "version": 1
 }
