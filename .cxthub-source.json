@@ -89,6 +89,10 @@
       "mode": "100644",
       "sha256": "551f47d6e7bbd45b16c8f7c36f730fb5b3ec3a322ff5914eb6bbc606d6c0b122"
     },
+    "cmd/cxt/fork_claude_test.go": {
+      "mode": "100644",
+      "sha256": "c7ab198f27e5f74be55c3f8c6aa7f148193fbf03cc19ac06b84c90d5401b8ad5"
+    },
     "cmd/cxt/fork_upload_test.go": {
       "mode": "100644",
       "sha256": "8ba2b3837ee8e86ab3692dea75f239fe3479989f0b55a42b112586bd6bb162ef"
@@ -211,7 +215,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "9d8e958b2d856b42e9d20af80ac3b0af1f9d9a2d63e06bfec25776ab37692900"
+      "sha256": "8ae105ffe9dddede3d11ccb029908ec6b87e9635fb40b27b32157137ae23904a"
     },
     "go.mod": {
       "mode": "100644",
@@ -1715,7 +1719,7 @@
     },
     "internal/adapters/session/id_rewrite.go": {
       "mode": "100644",
-      "sha256": "a05e1bd4991618735d8a9676b5a0fdb0ac87be525c211f75a10dd703cc7c02d4"
+      "sha256": "3628eb3ae485821865f57197d8895be20c85e768fa6f9228f6ccfe8c485f9da4"
     },
     "internal/adapters/session/id_rewrite_test.go": {
       "mode": "100644",
@@ -1743,7 +1747,7 @@
     },
     "internal/adapters/sessionrecords/claude.go": {
       "mode": "100644",
-      "sha256": "9b16a45c9e8306330661c562390d0e6b05c78970f818b3f4542b3c78903995c3"
+      "sha256": "31b85e41d1a7b3bb35217d67e34e60f8a18953ef67bbfed9ad96abae3f88f677"
     },
     "internal/adapters/sessionrecords/claude_at_once.go": {
       "mode": "100644",
@@ -1787,11 +1791,11 @@
     },
     "internal/adapters/sessionrecords/claude_strict.go": {
       "mode": "100644",
-      "sha256": "b14b052d494784e5604c2a03eb943780b65e01622e769141d8c52d98c3399f5d"
+      "sha256": "940518a967501cc08b9b39a2709c81d4686949bb357f83d39d41bbbad7b02fa2"
     },
     "internal/adapters/sessionrecords/claude_strict_test.go": {
       "mode": "100644",
-      "sha256": "603cbb4c83ebad0e9ebafc057e3f1da204655ae01badc3668c0d4b8b9810ae4d"
+      "sha256": "27195a1b37d68db79c67e36d3e5128523ad8ecd0c968fc4b3f65552afd0f994a"
     },
     "internal/adapters/sessionrecords/claude_test.go": {
       "mode": "100644",
@@ -2670,8 +2674,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "411a4034213064fa2441fff253d09bcc91dbd2c3",
+  "source_commit": "fd6fa9fa9b24e068c0393ada01ca450b87d53fcb",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "31c8f939bdac8448c1123c29bf8b1d646d7577a0",
+  "source_tree": "ab76d6f63a0252524801568a5c5dcc7aa13dfe93",
   "version": 1
 }
