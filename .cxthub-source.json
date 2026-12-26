@@ -1643,7 +1643,7 @@
     },
     "internal/adapters/selfupdate/smoke_test.go": {
       "mode": "100644",
-      "sha256": "053e49fa0974d5c46956c82ee2e10a39d40c90574bfd3fb273087bcf64254690"
+      "sha256": "72e3ed9974f21f4ccf6364ccc31d79f3e2db4da5fe5340c7e292d7c1dff6ccc2"
     },
     "internal/adapters/selfupdate/sshsig.go": {
       "mode": "100644",
@@ -2694,8 +2694,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "6692662eb6c8a16978cb80e18cbf9903a8331baf",
+  "source_commit": "4f43a922107c064ae4a2fcb393aa3860cb6b42f8",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "28be96a4d3cc1d9df1a759fed0d54d806c31346a",
+  "source_tree": "b8d389426aa260c99220c343fbc66e36a1649ace",
   "version": 1
 }
