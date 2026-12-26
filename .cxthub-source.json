@@ -215,7 +215,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "1617870cc8dd1888730ec38adddeb722f2ea05ba1d51e78ff945816a31ebc3d4"
+      "sha256": "fc3b4e04b85b19477e05f0c7cd86c4e0619286d7ec1b55d48140394f8dacc3c6"
     },
     "go.mod": {
       "mode": "100644",
@@ -623,7 +623,7 @@
     },
     "internal/adapters/capture/suspected.go": {
       "mode": "100644",
-      "sha256": "f645e15950431549434b48bcbdd436d5dba9f7fc1ee1c580efc9ca3a8c978181"
+      "sha256": "756125bccbc5b6da7744c425763fdbc344732769cef239341a624859f7c499d0"
     },
     "internal/adapters/capture/suspected_ask.go": {
       "mode": "100644",
@@ -647,11 +647,11 @@
     },
     "internal/adapters/capture/suspected_words.go": {
       "mode": "100644",
-      "sha256": "132a4dfc309aaba6c8f6f6d168137aa3ce9b2da95a43cbef88a93de19f3da5e4"
+      "sha256": "86141271c7c4e718ab0b1c14b14e0b5edd1332512011950c581d0977b4d15ab3"
     },
     "internal/adapters/capture/suspected_words_test.go": {
       "mode": "100644",
-      "sha256": "ab1748b05cae6610c435b51a21d391ad89bbf6da45dbb2b9adf92a226ed4d282"
+      "sha256": "671a7f54861a1147385b09c83bd80fb3c63d7c1d4202086e573b91c1f3c573f7"
     },
     "internal/adapters/capture/upload_paths_test.go": {
       "mode": "100644",
@@ -2694,8 +2694,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "2cb275e7364a4bc5734ace6e649dca3990275d4f",
+  "source_commit": "3b04b5035214f8d592b4998aabfa6d4880069a01",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "78699c642332448a52024dd38788f555cc7f2236",
+  "source_tree": "b3241f3cfd87b0a1d0bd1d4abef1c710e070ce14",
   "version": 1
 }
