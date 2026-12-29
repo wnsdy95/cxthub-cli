@@ -239,7 +239,7 @@
     },
     "integrations/claude-code/README.md": {
       "mode": "100644",
-      "sha256": "da1563f03631b2e0db43877ae70f02d7840b6a6fccd51d6f2d0809cdd9e4cfdb"
+      "sha256": "4a463126da7036b1a51d7fac06d9e38ad61492dc2bb791cd84a5ec142764c88a"
     },
     "integrations/claude-code/commands/cxt-doctor.md": {
       "mode": "100644",
@@ -271,7 +271,7 @@
     },
     "integrations/codex/README.md": {
       "mode": "100644",
-      "sha256": "1d3efca38531fcff436cec0ae33ca415e7ce869c41d3dd7429952caba6421271"
+      "sha256": "b3fd710af2dc79a6b0b162ad5bf9f6061b858eb18a313cd77a67281c1c63406e"
     },
     "integrations/codex/config.snippet.toml": {
       "mode": "100644",
@@ -283,7 +283,7 @@
     },
     "integrations/codex/prompts/AGENTS-snippet.md": {
       "mode": "100644",
-      "sha256": "a371a28d7c2881ea15fe239f18dddd526ddb475ae586166671cf1b13f9fef4e5"
+      "sha256": "5961b367f39af0ab55d59d3d8f4faa44b8a4f991ed31efbe27b2b0b9c6d31bd8"
     },
     "integrations/codex/prompts/cxt-doctor.md": {
       "mode": "100644",
@@ -2706,8 +2706,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "8933ebffc318eb2ae52d45afa92dc66f6d163bee",
+  "source_commit": "ba2c85ed3ece888c5d931f2cccecf9b8f79dcb54",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "af5794c11d9ae941dcefc796f3ba547da570635b",
+  "source_tree": "38ea0b53ec2ce22c946e1363f7a154ded9282a92",
   "version": 1
 }
