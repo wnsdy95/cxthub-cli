@@ -99,7 +99,7 @@
     },
     "cmd/cxt/hook_entry_test.go": {
       "mode": "100644",
-      "sha256": "65657be54959614da6dd7e289348fa68852a693239448c6c1bd57d4ac178a970"
+      "sha256": "aa6cf3f68eaf49926e618599e484dcf3c83955d9578229dbade1fa619dcd2db1"
     },
     "cmd/cxt/hook_listing_test.go": {
       "mode": "100644",
@@ -167,7 +167,7 @@
     },
     "cmd/cxt/suspected.go": {
       "mode": "100644",
-      "sha256": "b62b3eda675dbeca1a79908b9caeec1d0a083f995817e6df0a879a1c505f202a"
+      "sha256": "2662db2c66ea30176a7f28a036457d8d1f1165384786620305d53424a395be54"
     },
     "cmd/cxt/suspected_answers_test.go": {
       "mode": "100644",
@@ -175,7 +175,7 @@
     },
     "cmd/cxt/suspected_codex_test.go": {
       "mode": "100644",
-      "sha256": "5c5ca22167d62dd7a3488f48a9b9ae3717680d565e0e3119eeb1894fa9492fec"
+      "sha256": "c1559801b48218917a2da636b6a008997519bd649fbb6b936414117ebf91f677"
     },
     "cmd/cxt/suspected_console_windows_test.go": {
       "mode": "100644",
@@ -215,7 +215,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "1a84c3653c9da9ca6afe6a3adea8ee3dc3380459e8a8823dfdcfe9c6e63f0bfa"
+      "sha256": "58fdfcfa8cfeb2f05ce88a47633f07ee983fe4aef18bf50bfcf3529199ea3bcc"
     },
     "go.mod": {
       "mode": "100644",
@@ -571,7 +571,7 @@
     },
     "internal/adapters/capture/cxtsecrets.go": {
       "mode": "100644",
-      "sha256": "961ecad2a5d48b0f88444c6e7c780c18782e0dd4e96ac4882908fe35a60a4a83"
+      "sha256": "9d667832de1d60d11d47e0d8331dc562987080324883e14d7c53b183837d352c"
     },
     "internal/adapters/capture/cxtsecrets_encoding_test.go": {
       "mode": "100644",
@@ -579,7 +579,7 @@
     },
     "internal/adapters/capture/cxtsecrets_listed_test.go": {
       "mode": "100644",
-      "sha256": "5d85050727077608cb56d7672f6a6964175d01d2133140046cf78908d859b9ea"
+      "sha256": "53f7c6b2192c3c230e0b29ebf15dd3c2fce09c6007a3b5854c4dfeba62243a06"
     },
     "internal/adapters/capture/cxtsecrets_security_test.go": {
       "mode": "100644",
@@ -589,13 +589,21 @@
       "mode": "100644",
       "sha256": "70d2aa64377ece38c7cd176bf803a19ea600254488a1d16d505bd5185842c95a"
     },
+    "internal/adapters/capture/named_secret.go": {
+      "mode": "100644",
+      "sha256": "5285dadff37acd7e16b5e2b00b7a353c3f626adb7b4c9cb903077ba38be534b7"
+    },
+    "internal/adapters/capture/named_secret_test.go": {
+      "mode": "100644",
+      "sha256": "f3bb44f688b5e2407b3f64860d6a267fccfb56a5477d0e90eb644bc997310222"
+    },
     "internal/adapters/capture/native_memory_scrub.go": {
       "mode": "100644",
-      "sha256": "3c0889acced66e5bc69cd45fa1e78334caea9f04e40f5c37436de82e388af5a6"
+      "sha256": "794a5eeae3cda7c5e50db19a10fef49c890e913eb5182aec26ad51ce88ec17c2"
     },
     "internal/adapters/capture/secret_scrubber.go": {
       "mode": "100644",
-      "sha256": "84c2f70b6d50fe6c25dd3ea36dcb54fb0253901e74fc9503735c9e51888d088b"
+      "sha256": "3c3aff5276f22eb6418083857bf05b911b7ded1afe549fdc41f95090478dbedc"
     },
     "internal/adapters/capture/secret_scrubber_bench_test.go": {
       "mode": "100644",
@@ -627,11 +635,11 @@
     },
     "internal/adapters/capture/suspected.go": {
       "mode": "100644",
-      "sha256": "756125bccbc5b6da7744c425763fdbc344732769cef239341a624859f7c499d0"
+      "sha256": "cd718a160f71c34eb750b636a0b2c520f16969730356bafa33634b7af644897c"
     },
     "internal/adapters/capture/suspected_ask.go": {
       "mode": "100644",
-      "sha256": "c90aa3637391e36be510f11dae97fbcb362cc48c30e8c6ca7f8f4aa41fb5f7b5"
+      "sha256": "293ea1ea74471a0da8a561b7ce9899ac3e250a33672db2115543212344a04eb3"
     },
     "internal/adapters/capture/suspected_code.go": {
       "mode": "100644",
@@ -639,7 +647,7 @@
     },
     "internal/adapters/capture/suspected_step.go": {
       "mode": "100644",
-      "sha256": "eeabe0805bb8a31c565fc07fc81f390ed83a7508f8c3059db57678bf78e86482"
+      "sha256": "93c124641f63230601e59ed31d750df72d6b2c85984dc07752d924f2a193ad4a"
     },
     "internal/adapters/capture/suspected_store.go": {
       "mode": "100644",
@@ -647,7 +655,7 @@
     },
     "internal/adapters/capture/suspected_test.go": {
       "mode": "100644",
-      "sha256": "fe233753dbcb13d45245e58eeb02d1eb68f08cf1bb6fc3ca59097f9575f1cabc"
+      "sha256": "84cfc38a189f4236020e58b2ebbf6076acd17771853b28a9dd56fd37e6930398"
     },
     "internal/adapters/capture/suspected_words.go": {
       "mode": "100644",
@@ -659,7 +667,7 @@
     },
     "internal/adapters/capture/upload_paths_test.go": {
       "mode": "100644",
-      "sha256": "3482c82cc5b6e415b2da52b6de0779921319b1805a4d0e01762e764d633c09c1"
+      "sha256": "9c132e565b3bc0de32b7fa2f3857fac455ee2f43a121f0d5a485e161bd0bf06b"
     },
     "internal/adapters/chunkcas/chunkcas.go": {
       "mode": "100644",
@@ -935,11 +943,11 @@
     },
     "internal/adapters/delivery/cli/suspected.go": {
       "mode": "100644",
-      "sha256": "d019892b3fd436f1131899d98da419ddc38618166fd7f25eee943494582bd531"
+      "sha256": "096336fb6e0f85b122a667c04a2cfd23d0ef7c3d80fc0e7894306c5019ad56d1"
     },
     "internal/adapters/delivery/cli/suspected_questions.go": {
       "mode": "100644",
-      "sha256": "0a2f9b4b399ca8bcd82a1124f34429a77ea8f75c4d93b3af68cb0a230ff01ef0"
+      "sha256": "7c563fa386d98fa024bfcb0429775af590db8f63c5d103bf53701a44910b2853"
     },
     "internal/adapters/delivery/cli/suspected_questions_test.go": {
       "mode": "100644",
@@ -1775,7 +1783,7 @@
     },
     "internal/adapters/sessionrecords/claude_look.go": {
       "mode": "100644",
-      "sha256": "d1a0924fba48639bf185674ba10b36b88464c2e86dfe9557b578f807b0c72dca"
+      "sha256": "de81e3991febd18af4d7b05ea64e29d8f93fd347e5ebaa5da43ef416a54ab846"
     },
     "internal/adapters/sessionrecords/claude_origin_test.go": {
       "mode": "100644",
@@ -1795,11 +1803,11 @@
     },
     "internal/adapters/sessionrecords/claude_strict.go": {
       "mode": "100644",
-      "sha256": "940518a967501cc08b9b39a2709c81d4686949bb357f83d39d41bbbad7b02fa2"
+      "sha256": "6722ee7f694d9c78ee23bd2fc03bd5731c1ff531e245bfeb026ba09b2a307298"
     },
     "internal/adapters/sessionrecords/claude_strict_test.go": {
       "mode": "100644",
-      "sha256": "27195a1b37d68db79c67e36d3e5128523ad8ecd0c968fc4b3f65552afd0f994a"
+      "sha256": "4b2a77265c7e2f796d2476e2a8637be9ebd5aaf7b07f425ba64e4d526313f8f1"
     },
     "internal/adapters/sessionrecords/claude_test.go": {
       "mode": "100644",
@@ -1903,7 +1911,7 @@
     },
     "internal/adapters/sessionrecords/suspected_step_test.go": {
       "mode": "100644",
-      "sha256": "9a43e1acff7327bd4235437012055ba15211f4a744de40a3e7d95bd47285a4fa"
+      "sha256": "6e6f5298995fefb877928f16d81e4957dc5ce04c990f5c084dc9ddb3ac66d1e2"
     },
     "internal/adapters/sessionrecords/windows_integration_test.go": {
       "mode": "100644",
@@ -2698,8 +2706,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "c8642ae75bb637be8216d191751c1a66086ae326",
+  "source_commit": "911320d936f1156c1d7836d428e4a693475286af",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "f2cfba0d77764c8b1199de0d939a735bb3b432a1",
+  "source_tree": "301b5b9bbfdb9af45cbdf539f6eeae5494e8005a",
   "version": 1
 }
