@@ -215,7 +215,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "43fa7ce883e27fc5feccc9d1c1d57572cf04697157abba15a0fa13fbd72882a4"
+      "sha256": "e5ba1666109dadf874cf8ac5c485906d84bc1d9de835ff95e6b23a496c5d67b4"
     },
     "go.mod": {
       "mode": "100644",
@@ -263,7 +263,7 @@
     },
     "integrations/claude-code/commands/cxt-search.md": {
       "mode": "100644",
-      "sha256": "134eee077f1f36b8ca8d7c8404de3884ccc713b0515c5f0d63e99c0d95e888ac"
+      "sha256": "4db902a0fb260b64fa9a32b7ab47dd538d880252f1cd58d23ae843372195e9f0"
     },
     "integrations/claude-code/hooks/hooks.json": {
       "mode": "100644",
@@ -307,7 +307,7 @@
     },
     "integrations/codex/prompts/cxt-search.md": {
       "mode": "100644",
-      "sha256": "9897f4af6ac6f318c622834e6c2da79070b62d9041004be48b39ba099d374927"
+      "sha256": "f0141e8435f291066284e2b2cf45a03913bdda95c509372417c2e22b515b612a"
     },
     "internal/adapters/agenthooks/claim.go": {
       "mode": "100644",
@@ -2722,8 +2722,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "349efa9324c530da10292fddaf6ea6021361d08e",
+  "source_commit": "dfba62bf2fea641529e56cb961e567f7a224589d",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "985d5bc1aba368cf2e1bfaf57143a2bcb4a3a265",
+  "source_tree": "956c2e53f0a9e9584568f41844190dd4998f0f7c",
   "version": 1
 }
