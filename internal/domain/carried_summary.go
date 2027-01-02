@@ -31,7 +31,7 @@ func WithoutProviderContinuation(summary string) string {
 		if strings.TrimSpace(line) == extractiveFallbackDeltaMarker {
 			break
 		}
-		if indent, _, ok := numberedLine(line); ok && indent == 0 {
+		if read, ok := readSummarySectionLine(line); ok && read.indent == 0 {
 			lastSection = index
 		}
 	}
@@ -55,36 +55,11 @@ func WithoutProviderContinuation(summary string) string {
 }
 
 // WithoutNumberedSections drops the numbered sections whose title drop
-// accepts. drop is given the title as numberedMemorySectionTitle reads it: in
-// lower case, without the number and the surrounding '*', '#', ':' and
-// spaces. A numbered line indented at most three spaces starts a section
-// unless it is indented deeper than the section it is in, so a numbered list
-// inside a section stays inside it. A section ends at the next section, at
-// the cxt conversation delta, at either header of an extractive digest, or at
-// a provider's continuation header.
+// accepts, with every line nested in them, numbered or not (summarySections).
+// drop is given the title in lower case, without the number and the
+// surrounding '*', '#', ':' and spaces.
 func WithoutNumberedSections(summary string, drop func(title string) bool) string {
-	if summary == "" {
-		return ""
-	}
-	lines := strings.SplitAfter(summary, "\n")
-	out := make([]string, 0, len(lines))
-	sectionIndent, skipping := -1, false
-	for _, line := range lines {
-		if indent, title, ok := numberedLine(line); ok && (sectionIndent < 0 || indent <= sectionIndent) {
-			sectionIndent, skipping = indent, drop(title)
-		} else if summaryPartBoundary(strings.TrimSpace(line)) {
-			// The blank line that set the part apart went with the dropped
-			// section; it is put back.
-			if skipping && len(out) > 0 && strings.TrimSpace(out[len(out)-1]) != "" {
-				out = append(out, "\n")
-			}
-			sectionIndent, skipping = -1, false
-		}
-		if !skipping {
-			out = append(out, line)
-		}
-	}
-	return strings.TrimSpace(strings.Join(out, ""))
+	return withoutSummarySections(summary, drop)
 }
 
 // withoutCodexTasks drops, from a summary Codex wrote, what stands under a
@@ -111,30 +86,6 @@ func withoutCodexTasks(summary string) string {
 	return strings.Join(out, "")
 }
 
-// summaryHeadingLine reads a heading at the left margin: how deep it is, the
-// number signs of a Markdown one and more for the others, and its title in
-// lower case without the signs around it. The depth is 0 for any other line.
-func summaryHeadingLine(line string) (level int, title string) {
-	const bold, numbered = 7, 8
-	if !atLeftMargin(line) {
-		return 0, ""
-	}
-	line = strings.TrimSpace(line)
-	signs := len(line) - len(strings.TrimLeft(line, "#"))
-	switch {
-	case signs > 0 && signs <= 6 && strings.HasPrefix(line[signs:], " "):
-		level = signs
-	case len(line) > 4 && strings.HasPrefix(line, "**") && strings.HasSuffix(strings.TrimRight(line, ":"), "**"):
-		level = bold
-	default:
-		if _, title, ok := numberedLine(line); ok {
-			return numbered, title
-		}
-		return 0, ""
-	}
-	return level, strings.ToLower(strings.Trim(line, "*#: "))
-}
-
 // summaryPartBoundary reports whether a trimmed line starts a part of a
 // stored summary that no numbered section of the part before runs into.
 func summaryPartBoundary(trimmed string) bool {
@@ -142,10 +93,10 @@ func summaryPartBoundary(trimmed string) bool {
 		trimmed == extractiveConversationDeltaHeader || isProviderContinuationHeader(trimmed)
 }
 
-func numberedLine(line string) (indent int, title string, ok bool) {
-	body := strings.TrimRight(line, "\r\n")
-	title, ok = numberedMemorySectionTitle(body)
-	return len(body) - len(strings.TrimLeft(body, " ")), title, ok
+// knownSummarySection reports whether a title is one of those the tool is asked
+// to write its summary under.
+func knownSummarySection(title string) bool {
+	return startsWithAny(title, SummaryDroppedSectionPrefixes) || startsWithAny(title, summaryKeptSectionPrefixes)
 }
 
 func atLeftMargin(line string) bool {
@@ -244,14 +195,15 @@ func OtherSessionSection(title string) bool {
 // files, errors, problem solving) and the assistant outcomes of the
 // conversation after the summary are kept. Left out are the provider's
 // closing paragraphs, the sections of the writer's own requests, tasks and
-// plans, the provider's opening line with the "Summary:" line under it, the
-// reminder blocks around them, and the user lines of the conversation after
+// plans, the provider's opening line with its notices above it and the
+// "Summary:" line under it, the reminder blocks around them, and the user lines of the conversation after
 // the summary: what that session was asked, by its person or by its parent,
 // was asked of that session. A conversation digest left with no line goes,
 // and one stored after a summary under the header of a digest that stands in
 // for an unavailable summary is given the header of the conversation after
 // one.
 func SummaryForAnotherSession(summary string) string {
+	summary = withoutSummaryNotices(summary, SummaryOpenerPrefixes)
 	summary = withConversationDeltaHeader(WithoutProviderContinuation(summary))
 	summary = withoutDigestItems(summary, func(heading, _ string) bool { return heading == extractiveFallbackUsersHeader })
 	summary = WithoutNumberedSections(withoutCodexTasks(summary), OtherSessionSection)
@@ -297,7 +249,7 @@ func systemReminderEnd(lines []string, start int) int {
 	for index := start; index < len(lines); index++ {
 		trimmed := strings.TrimSpace(lines[index])
 		if index > start {
-			if _, _, section := numberedLine(lines[index]); section || summaryPartBoundary(trimmed) {
+			if _, section := readSummarySectionLine(lines[index]); section || summaryPartBoundary(trimmed) {
 				return -1
 			}
 		}

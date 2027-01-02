@@ -75,27 +75,6 @@ func withoutStructuredTaskNarrative(summary string) string {
 	return WithoutNumberedSections(summary, isTaskSectionTitle)
 }
 
-func numberedMemorySectionTitle(line string) (string, bool) {
-	line = strings.TrimRight(line, "\r\n")
-	trimmedLeft := strings.TrimLeft(line, " ")
-	if len(line)-len(trimmedLeft) > 3 {
-		return "", false
-	}
-	line = strings.TrimSpace(trimmedLeft)
-	if line == "" || line[0] < '1' || line[0] > '9' {
-		return "", false
-	}
-	i := 1
-	for i < len(line) && line[i] >= '0' && line[i] <= '9' {
-		i++
-	}
-	if i+1 >= len(line) || line[i] != '.' || line[i+1] != ' ' {
-		return "", false
-	}
-	title := strings.ToLower(strings.Trim(strings.TrimSpace(line[i+2:]), "*#: "))
-	return title, true
-}
-
 func isTaskSectionTitle(title string) bool {
 	return title == "pending tasks" || title == "open tasks" ||
 		strings.HasPrefix(title, "pending tasks ") || strings.HasPrefix(title, "open tasks ")

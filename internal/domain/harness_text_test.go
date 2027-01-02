@@ -27,6 +27,7 @@ type harnessTextFixture struct {
 		OpenerPrefixes         []string `json:"opener_prefixes"`
 		ClosingPrefixes        []string `json:"closing_prefixes"`
 		DroppedSectionPrefixes []string `json:"dropped_section_prefixes"`
+		KeptSectionPrefixes    []string `json:"kept_section_prefixes"`
 		CodexDroppedHeadings   []string `json:"codex_dropped_headings"`
 	} `json:"summary_projection"`
 	WorkflowPrefixes struct {
@@ -35,6 +36,13 @@ type harnessTextFixture struct {
 	} `json:"workflow_prefixes"`
 	Cases                  []harnessTextCase       `json:"cases"`
 	SummaryProjectionCases []summaryProjectionCase `json:"summary_projection_cases"`
+	// A summary opening case is the text of a user's message, and whether it
+	// is a summary the coding tool wrote of the conversation.
+	SummaryOpeningCases []struct {
+		Name    string `json:"name"`
+		Text    string `json:"text"`
+		Summary bool   `json:"summary"`
+	} `json:"summary_opening_cases"`
 }
 
 // A summary projection case is a stored summary and what another session is
@@ -93,6 +101,7 @@ func TestHarnessTextFollowsTheSharedFixture(t *testing.T) {
 		{"summary_projection.opener_prefixes", SummaryOpenerPrefixes, fixture.SummaryProjection.OpenerPrefixes},
 		{"summary_projection.closing_prefixes", SummaryClosingPrefixes, fixture.SummaryProjection.ClosingPrefixes},
 		{"summary_projection.dropped_section_prefixes", SummaryDroppedSectionPrefixes, fixture.SummaryProjection.DroppedSectionPrefixes},
+		{"summary_projection.kept_section_prefixes", summaryKeptSectionPrefixes, fixture.SummaryProjection.KeptSectionPrefixes},
 		{"summary_projection.codex_dropped_headings", codexDroppedHeadings, fixture.SummaryProjection.CodexDroppedHeadings},
 	} {
 		if !reflect.DeepEqual(list.got, list.wants) {

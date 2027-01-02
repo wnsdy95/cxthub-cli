@@ -51,7 +51,7 @@ func (d *RuleDistiller) Distill(_ context.Context, cir domain.CIRDocument, nativ
 				// boilerplate and mislabel it as agent-written (#38).
 				// The provider's closing paragraphs speak to the session it
 				// compacted, not to any reader of its memory.
-				candidate := domain.WithoutProviderContinuation(domain.LatestProviderCompactionGeneration(ev.Blocks[0].Text))
+				candidate := domain.WithoutProviderContinuation(domain.LatestProviderCompactionGeneration(domain.WithoutSummaryNotices(ev.Blocks[0].Text)))
 				if !containsSyntheticSeedText(candidate) {
 					compactSummary = candidate // last wins: newest cumulative summary
 					compactSummaryAt = i

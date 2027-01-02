@@ -130,8 +130,8 @@ func SegmentConversation(conversation CIRDocument, span EventSpan) CIRDocument {
 // CompactionSummaryMessage reports whether an event is the summary a coding
 // tool wrote of the conversation when it compacted it: a message the tool
 // flagged as one (Claude Code's isCompactSummary), or user-side text that
-// opens as the tool opens such a summary (SummaryOpenerPrefixes), for a
-// record that carries no flag.
+// opens as the tool opens such a summary (summaryOpening), for a record that
+// carries no flag.
 func CompactionSummaryMessage(event Event) bool {
 	if event.Kind != EventMessage {
 		return false
@@ -144,10 +144,16 @@ func CompactionSummaryMessage(event Event) bool {
 	}
 	for _, block := range event.Blocks {
 		if strings.TrimSpace(block.Text) != "" {
-			return startsWithAny(leftTrimmedText(block.Text), SummaryOpenerPrefixes)
+			return summaryOpening(block.Text, SummaryOpenerPrefixes) >= 0
 		}
 	}
 	return false
+}
+
+// WithoutSummaryNotices drops what the coding tool put above the line that
+// opens such a summary: notices about it, which are not of it.
+func WithoutSummaryNotices(text string) string {
+	return withoutSummaryNotices(text, SummaryOpenerPrefixes)
 }
 
 // AnchoredSummaryOwed reports whether the report names a commit to summarize

@@ -252,3 +252,24 @@ func TestAnchoredSummaryOfKeepsTheMarkOfTheToolsOwnTasks(t *testing.T) {
 		t.Fatalf("no task, and a mark: %+v", body)
 	}
 }
+
+// A summary the tool wrote is known by its opening line as the shared fixture
+// says, and by the tool's own mark where the line is not known.
+func TestCompactionSummaryMessageFollowsTheSharedCases(t *testing.T) {
+	cases := readHarnessTextFixture(t).SummaryOpeningCases
+	if len(cases) == 0 {
+		t.Fatal("the fixture has no summary_opening_cases")
+	}
+	for _, c := range cases {
+		event := Event{Kind: EventMessage, Role: "user", Blocks: []ContentBlock{{Type: "text", Text: c.Text}}}
+		if got := CompactionSummaryMessage(event); got != c.Summary {
+			t.Errorf("%s: %v", c.Name, got)
+		}
+		if event.CompactSummary = true; !CompactionSummaryMessage(event) {
+			t.Errorf("%s: the mark is not read", c.Name)
+		}
+		if given := WithoutSummaryNotices(c.Text); c.Summary != startsWithAny(given, SummaryOpenerPrefixes) || !c.Summary && given != c.Text {
+			t.Errorf("%s: without its notices: %q", c.Name, given)
+		}
+	}
+}

@@ -24,6 +24,7 @@ func TestConversationManifestWireAndFixtureParity(t *testing.T) {
 	for _, name := range []string{
 		"conversation_manifest.go", "conversation_manifest_build.go", "conversation_manifest_test.go",
 		"document_identity_json.go", "document_identity_json_test.go",
+		"summary_sections.go",
 		// The code these check differs between the two sides; what it must do does not.
 		"canonical_stream_test.go", "document_representation_publication_test.go",
 		filepath.Join("testdata", "doc_finalization_vectors.json"),
