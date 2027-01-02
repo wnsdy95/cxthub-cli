@@ -219,7 +219,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "b27a401475dd420227ef28a98dc2bb452827707a6c89910680c6b264841afdfc"
+      "sha256": "b9b5bb88f0baa2185ab1f3ad43219ee56bdfd49f26b5863900c4e4703ba027de"
     },
     "go.mod": {
       "mode": "100644",
@@ -387,7 +387,7 @@
     },
     "internal/adapters/backendclient/anchored_summary_test.go": {
       "mode": "100644",
-      "sha256": "23c66b1b3c7472642316c1611562eb1d1b3e7ac77bcb3283969a395f61db60a7"
+      "sha256": "815b93e9ec0b460fcd3557a108f1f18709095e051a4f445fb146685b1c203686"
     },
     "internal/adapters/backendclient/anchored_usage_test.go": {
       "mode": "100644",
@@ -2031,11 +2031,11 @@
     },
     "internal/app/branch_summary.go": {
       "mode": "100644",
-      "sha256": "9d8f0a7b8f48a117d01cb35894faa7a1b479c02ea0ad6d4df82f29e4de115553"
+      "sha256": "41e84351cc423a823bb0f1d15e06d4885bbff2864ef43b564f4e4e3f0631b479"
     },
     "internal/app/branch_summary_test.go": {
       "mode": "100644",
-      "sha256": "80c4e053afaa8ff57597c296c607d5757c4fcd346fa93adc0571b5db577f1dea"
+      "sha256": "0f066f92b1683cb9a8ed09868abfcc495ec79605696456047387a43ff542effd"
     },
     "internal/app/doc.go": {
       "mode": "100644",
@@ -2255,7 +2255,7 @@
     },
     "internal/domain/anchored_summary.go": {
       "mode": "100644",
-      "sha256": "82528588ec9644d5fcb7cd01b9456c4fec7c775b81c94bd060b364bdb2740b72"
+      "sha256": "de4172f9579f276dc3359e48257cf2600889ae546961370abe963923c98af3fb"
     },
     "internal/domain/anchored_summary_test.go": {
       "mode": "100644",
@@ -2818,8 +2818,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "e28402cb86c9d01da2015faa9859b607aedf30c2",
+  "source_commit": "b2b0729ae3aa22356a3d29ec4f1c7d0b25096a43",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "248de0f1a6ed260b2ee02c44acb6ac11d7015e8f",
+  "source_tree": "0df0fe5a72435abbdcc38763a4679e67b91d1a44",
   "version": 1
 }
