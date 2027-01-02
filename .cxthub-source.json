@@ -219,7 +219,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "830b0f13273f53b64c69c5834a07534dcce84829a7e7519fb88b57a0554b1401"
+      "sha256": "b80d063bf58899b24c242a74e72dea49f9493faa8722df348ba93e8530347091"
     },
     "go.mod": {
       "mode": "100644",
@@ -2031,11 +2031,11 @@
     },
     "internal/app/branch_summary.go": {
       "mode": "100644",
-      "sha256": "bd43b18cc7fa6ada942931c76173020372a176cc4d0e2dea764a6b85deadff6f"
+      "sha256": "f439a1af373e395403394bcb74b9d760542b6841b1c1689a7d7940326fd505a7"
     },
     "internal/app/branch_summary_test.go": {
       "mode": "100644",
-      "sha256": "c0a2909d24dfb3f1c7d2934a252496b7ee63ac398cdeca283b8ed3a12d9593f5"
+      "sha256": "a6e570a5514cc2c9e7f5590e3f4b5e624695416e5180e4476f8b3f8e3b538345"
     },
     "internal/app/doc.go": {
       "mode": "100644",
@@ -2255,7 +2255,7 @@
     },
     "internal/domain/anchored_summary.go": {
       "mode": "100644",
-      "sha256": "de4172f9579f276dc3359e48257cf2600889ae546961370abe963923c98af3fb"
+      "sha256": "c8a7b4a015f1e7a900f5ff430d20aaeb9c896be5bc3f6f8604ba5ffc74c149ae"
     },
     "internal/domain/anchored_summary_test.go": {
       "mode": "100644",
@@ -2440,6 +2440,14 @@
     "internal/domain/host_findings_test.go": {
       "mode": "100644",
       "sha256": "db7b9fc506bafc4251336618f2dfd7ab6c5196a8b9cfa736e43cecfc0db1cf0a"
+    },
+    "internal/domain/memory_excerpt.go": {
+      "mode": "100644",
+      "sha256": "64f7fe9940a1684b2c0cff104150565c84b1471dd1f303a2819d7f4ba5cb11bb"
+    },
+    "internal/domain/memory_excerpt_test.go": {
+      "mode": "100644",
+      "sha256": "50264c14229509511186051d930351169554c5ab9b31362438e34aa102a92509"
     },
     "internal/domain/memory_prompt.go": {
       "mode": "100644",
@@ -2826,8 +2834,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "c38894f0ede704fc87cf5fe3f3522f650eddf359",
+  "source_commit": "181a951c51d3079f96caf12b21567ebc546212df",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "c30c4743ee87e71f2a88cc68005cba3de3fe3c90",
+  "source_tree": "de9febf8a4a4837e54d5129fba7dccc0020ad653",
   "version": 1
 }
