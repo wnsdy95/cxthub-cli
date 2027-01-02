@@ -219,7 +219,7 @@
     },
     "docs/CLI.md": {
       "mode": "100644",
-      "sha256": "ac08472d2bfb1adf572dd20895bf49670e9ea2256aceef3e904461a76dc34b65"
+      "sha256": "830b0f13273f53b64c69c5834a07534dcce84829a7e7519fb88b57a0554b1401"
     },
     "go.mod": {
       "mode": "100644",
@@ -2031,11 +2031,11 @@
     },
     "internal/app/branch_summary.go": {
       "mode": "100644",
-      "sha256": "41e84351cc423a823bb0f1d15e06d4885bbff2864ef43b564f4e4e3f0631b479"
+      "sha256": "bd43b18cc7fa6ada942931c76173020372a176cc4d0e2dea764a6b85deadff6f"
     },
     "internal/app/branch_summary_test.go": {
       "mode": "100644",
-      "sha256": "0f066f92b1683cb9a8ed09868abfcc495ec79605696456047387a43ff542effd"
+      "sha256": "c0a2909d24dfb3f1c7d2934a252496b7ee63ac398cdeca283b8ed3a12d9593f5"
     },
     "internal/app/doc.go": {
       "mode": "100644",
@@ -2263,11 +2263,11 @@
     },
     "internal/domain/branch_commits.go": {
       "mode": "100644",
-      "sha256": "65a4755d0312dbb13660e359cefb039964295c24393f1e212e3fb1a10b39dd55"
+      "sha256": "b3573935638d370b749276673b71aedd9997141d979bd92e843707b61a239683"
     },
     "internal/domain/branch_commits_test.go": {
       "mode": "100644",
-      "sha256": "99867b77a2696f0161626709dc12fa7a76cd8a2dc185629431cf73d605c2b03a"
+      "sha256": "932eea4836f8963f9010d0945f0024b4463f84c2d209d48c5787c5e20d6c225a"
     },
     "internal/domain/branch_ids.go": {
       "mode": "100644",
@@ -2826,8 +2826,8 @@
       "sha256": "21754dc51a4623495c92d8b3626577c5a9456b4240a7b9e35fabddfd6629f4e8"
     }
   },
-  "source_commit": "c68e15cf700f6ff790b9313f555cbad6f2dd3fea",
+  "source_commit": "b7fc57ffff5f39687abbbc9f31fc5e7e13e8f195",
   "source_repository": "wnsdy95/cxthub",
-  "source_tree": "c58371e29eb021a8a675f731c3bb182a84c1010a",
+  "source_tree": "374512948be7af38ad675454b72e0873331da23d",
   "version": 1
 }
